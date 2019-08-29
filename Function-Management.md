@@ -18,4 +18,4 @@ Functions are imported as a .3df file. To import click on the chevron icon ![imp
 
 ## Exporting Functions
 
-You may export functions individually by using the export action shown as (4) in the [Details](#Details) section. Also, you can export several functions at a time by clicking its header to make it selected as shown as (1) in the [Details](#Details) section and clicking the download button ![export functions icon](https://i.imgur.com/eRc7LnU.png). You will be prompted for a file name for your function pack.
+You may export functions individually by using the export action shown as (4) in the [Reference](#Reference) section. Also, you can export several functions at a time by clicking its header to make it selected as shown as (1) in the [Reference](#Reference) section and clicking the download button ![export functions icon](https://i.imgur.com/eRc7LnU.png). You will be prompted for a file name for your function pack.
