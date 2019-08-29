@@ -25,6 +25,6 @@ Context aware elements in the UI will appear or not based first on the editor on
 Every threedee.io project is a function as defined as code plus assets. However, not all functions are projects: imagine a type of window you modeled. It is not enough to be a "project" by itself but you wouldn't want to model it again for a different project. Instead, a function might import several other helper functions and use them freely in their code. This applies to both projects and reusable functions. 
 
 Please check the following topics for in-depth explanations:
-* [Functions](Functions)
+* [Modeling](Modeling)
 * [Function Editor](Function-Editor)
 * [Asset Panel](Asset-Panel)
