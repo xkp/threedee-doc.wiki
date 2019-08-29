@@ -1,0 +1,39 @@
+## Reference
+
+![project management reference](https://i.imgur.com/EVmIKZ3.png)
+
+1. The batch render button as described in [Batch Rendering](#Batch-Rendering)
+2. The batch results button as described in [Batch Results](#Batch-Results)
+3. The batch cancel button, a user may cancel any rendering job at any time.
+4. The batch progress scrollbar showing visual progress of a batch job.
+5. The batch progress scrollbar's hint showing numerical progress of a batch job. 
+
+## Introduction
+
+Batch rendering is the process by which variations of a threedee model are produced. The resulting models will be produced in standard fbx format and be available as soon as produced. See [Batch Results](#Batch-Results).
+
+## Batch Rendering
+
+Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on any project in order to render multiple variations. Doing so opens the batch render dialog:
+
+![batch render](https://i.imgur.com/SSkPEDq.png)
+
+1. Variation selector: A project may contain several variations, the user may choose which of those to batch render.
+2. Amount: how many different fbx files are to be generated.
+3. Seed selector: A threedee variation is defined by a single number or seed, the user may wish to render previously rendered variations.
+4. Variation list: All variations selected by the user will appear in the list, different number of fbx files can be rendered for any variation.
+5. Style selector: The material styles to be used in the rendering process, if multiple styles are specified a random one will be selected for any particular fbx file.
+6. Level of detail selector: threedee models might contain information on how to render on multiple quality levels. 
+7. Thread count selector: how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
+
+## Batch Results
+
+To access the results of a batch rendering operation click the folder icon ![batch results](https://i.imgur.com/OnDBjAs.png) to open the results dialog:
+
+![batch result dialog](https://i.imgur.com/7JZUrsR.png)
+
+1. The folder in the file system where the fbx files are generated.
+2. The name of the variation rendered, "-" means the original model.
+3. The seed of the rendered files, which is equal to its file name. You can copy this value to render the same variation again.
+4. The number of errors encountered when rendering the file. Errors do not necessarily mean the model is wrong as some might be expected.  
+
