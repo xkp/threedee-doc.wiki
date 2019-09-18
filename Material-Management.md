@@ -20,7 +20,7 @@ We differ from most 3D modeling software in that we do not provide a complicated
 
 Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Material" on the context menu that pops. The material dialog will appear:
 
-![material dialog](https://i.imgur.com/t2RwEQW.png)
+![material dialog](https://i.imgur.com/bOSizwe.png)
 
 1. The material's name
 2. The material's kind, to be deprecated
