@@ -14,6 +14,8 @@ Materials provide users with a way to color their geometries. Our product offers
 
 A style pairs a name (class, in css), such as "glass" with several materials. When an style is applied to a particular variation, a single random material is chosen for each class and applied into any geometry with said class. The result is a 3d model with distinct materials. All materials in a single style should match among themselves so each combination is appropriate (or good looking) for any variation. A user will end up with several styles that can be applied to any model as long as a naming convention is followed.
 
+We differ from most 3D modeling software in that we do not provide a complicated, feature rich material system. We felt there were too many of those to invent a new one. Instead, we have chosen to work with third party systems such as 3D Studio Max, Unity, etc. This will work by specifying enough information in our materials to be able to substitute them for "real" materials defined in third party rendering backends that are supported.
+
 ## Creating Materials
 
 Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Material" on the context menu that pops. The material dialog will appear:
