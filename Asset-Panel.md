@@ -42,7 +42,7 @@ Some other variations can be produced with new sketches, where a more nuanced dr
 
 Labels are a fundamental part in threedee. For anything to work the system must know what is what, for instance, when ready to populate a facade, the system must know which faces are intended to be a facade. Therefore, faces and edges must be tagged with a correct label. 
 
-label assignment happens in many ways, depending on the instruction that produces the geometry. For instance, when extruding profiles, each profile segment can be assigned a label so every face produced by that segment carries such label. On drawing editors the "assign" action is used to tag the current selection with the corresponding label.
+Label assignment can happen in many ways depending on the instruction that produces the geometry. For instance, when extruding profiles, each profile segment can be assigned a label so every face produced by that segment carries such label. On drawing editors the "assign" action is used to tag the current selection with the corresponding label.
 
 In many cases, the system would automatically assign predefined labels to edges, such labels are: north south east and west. There is nothing special about these labels, they are simply provided to avoid repetition and to communicate among functions. 
 
@@ -58,6 +58,10 @@ Profiles are used as part of the extrude instruction and create volume from flat
 
 Profile segments can be controlled using variables, for instance, the height of all segments marked as "first floor" can equal the value a variable. In such case, not only several profiles can be guaranteed to end at the same point, but that point can be changed changed by the end user without having modify the profile.
 
+The direction of the profile in the editor determines the shape of the extrusion. Profiles going to the right will produce geometry moving "out" of the original segment. In other words, the geometry would grow wider. Profiles moving to the left will shrink the extrusion often to the point of collapsing it. Imagine a simple house roof. Conversely, profiles going "up" in the y axis will create positive volume and negative profiles will move inwards, such as in a swimming pool.
+
+Overhangs, defined as profiles which segments move both up and down are not yet supported.
+
 ### actions
 
 * edit: it will open the profile editor.
@@ -66,9 +70,9 @@ Profile segments can be controlled using variables, for instance, the height of 
 
 ## Functions
 
-Functions are the basic unit of execution in threedee and are detail in [Modeling](Modeling). The relevant part is that any function can contain several other as assets. You may think of these assets as user defined tools where its users only provide the input geometry and just need to invoke. Think, for instance, about a "pool" function that creates a swimming pool, any user of that function will create, somewhere in its model, a rectangular space and then use the asset function as another instruction.
+Functions are the basic unit of execution in threedee and are detail in [Modeling](Modeling). The relevant part is that any function can contain several others as assets. You may think of these assets as user defined tools where its users only provide the input geometry and just need to invoke. Think, for instance, about a "pool" function that creates a swimming pool, any user of that function will create, somewhere in its model, a rectangular space and then use the asset function as another instruction.
 
-The function in the asset list can be internal or imported. Internal functions are created with the Convert to Function feature on the function editor. Imported functions can be obtained from other users or projects, these will not be editable. 
+The function in the asset list can be internal or imported. Internal functions are created with the Convert to Function feature on the [function editor](Function-Editor). Imported functions can be obtained from other users or projects, these will not be editable. 
 
 ### actions
 
