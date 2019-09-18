@@ -2,9 +2,9 @@
 
 Functions are the central unit of processing in threedee. As in any procedural 3d modeler, the idea is to describe *how* a model is built instead of actually building the model out of vertices, edges and faces. A threedee function is a combination of assets and code whose job is to transform an input (often a plain drawing) into the desired 3d model.
 
-For instance, the process of building a simple house can be described as: start with a plot, make some cuts to it to define the living spaces (yard, main house, chimney, backyard), then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all.
+For instance, the process of building a simple house can be described as: start with a plot, make some cuts to it to define the living spaces (yard, main house, chimney, backyard), then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all. See the [tutorial](#Tutorial) for an example of such a house.
 
-As you can see each step (or instruction) builds on the results of the previous one. In threedee, we represent instructions as visual nodes (see [Function Editor](Function-Editor)) each with inputs and outputs. Those are connected to each other forming the instruction graph whose execution builds procedural 3d models. At the root of such graph is an special instruction "input" which receives the initial geometry (the plot in the house example) and from there on, any instructions whose input is fulfilled gets executed.
+Each step (or instruction) builds on the results of the previous one. In threedee, we represent instructions as visual nodes (see [Function Editor](Function-Editor)) each with inputs and outputs. Those are connected to each other forming the instruction graph whose execution builds procedural 3d models. At the root of such graph is an special instruction "input" which receives the initial geometry (the plot in the house example) and from there on, any instructions whose input is fulfilled gets executed.
 
 Then there is the issue of correctness. A house is not good when the main door looks at the backyard.  And since we can work with any arbitrary input, we must enforce rules to ensure that the final product makes sense. We call our technique "constrained sketches", where the word sketches is used to signify that whatever the user draws is just an idea of the actual geometry that will be processed. Therefore the user must specify the conditions for any input to be suitable for a particular function. A house can not be built on a plot that is just a few centimeters in size.
 
@@ -12,7 +12,7 @@ Finally, the objective of a procedural modeler is to be able to generate differe
 
 * input variations: such as the plot in the house, a threedee model will be built on arbitrary surfaces.
 * measurement variations: most our instructions allow a range of measurements and each individual variation will be built using a random value on the range.
-* interpolation variations: for drawings, the system allow to specify a second drawing and have t automatically choose a variation in between the 2 drawings as the result.
+* interpolation variations: for drawings, the system allow to specify a second drawing and have it automatically choose a variation in between the 2 drawings as the result.
 * structural variations: the may choose among different structural options, for instance, different doors to fill a space or several garden designs.
 * material variations: we've build an style system so each rendering may have a distinct, yet coherent, set of materials.
 
