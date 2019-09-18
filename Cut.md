@@ -41,12 +41,12 @@ When using this mode, the system will try to fit a variable number of cuts of va
 
 ![repeat](https://i.imgur.com/ANNpgCt.png)   
 
-1- the repeat mode: by amount or by length
-2- the primary distance and its range
-3- the secondary primary distance and its range
-4- a maximum number of cuts to be performed, optional
-5- the size of the start and end segments if needed
-6- how to distribute the leftover space: add to primary, secondary, or margin
-7- how to orient every cut when source and target are not parallel
-8- configure the labels for the created primitives
-9- configure the labels for the edges created during the operation
+1. the repeat mode: by amount or by length
+2. the primary distance and its range
+3. the secondary primary distance and its range
+4. a maximum number of cuts to be performed, optional
+5. the size of the start and end segments if needed
+6. how to distribute the leftover space: add to primary, secondary, or margin
+7. how to orient every cut when source and target are not parallel
+8. configure the labels for the created primitives
+9. configure the labels for the edges created during the operation
