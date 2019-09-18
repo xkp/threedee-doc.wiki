@@ -25,7 +25,7 @@ In the rest of this page we will present a [step by step tutorial](#Tutorial), b
 
 ## Tutorial   
 
-For this tutorial we will build the house with chimney used to illustrate threedee on the introduction page. This example presents the user with the simple loop used anywhere in modeling: Cut/Select/Extrude. The combination of these three instructions will provide most of the static modeling in threedee. Download the tutorial from [here](files/Chimney.3de "Tutorial 1").
+For this tutorial we will build the house with chimney used to illustrate threedee on the introduction page. This example presents the user with the simple loop used anywhere in modeling: Cut/Select/Extrude. The combination of these three instructions will provide most of the static modeling in threedee. Download the tutorial from [here](files/Chimney.3de "Tutorial 1"): https://github.com/xkp/threedee-doc/wiki/files/Chimney.3de.
 
 * [Input](#Input)
 * [Blueprint](#Blueprint)
