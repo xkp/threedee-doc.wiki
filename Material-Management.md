@@ -31,7 +31,7 @@ Create a material by clicking on the plus icon ![create material icon](https://i
 
 Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Style" on the context menu that pops. The style dialog will appear:
 
-![style dialog](https://i.imgur.com/TL3L3Pw.png)
+![style dialog](https://i.imgur.com/hPVukDE.png)
 
 1. The style's name
 2. Type a name and click the plus sign or hit enter to add a class.
@@ -43,8 +43,6 @@ Create a material by clicking on the plus icon ![create material icon](https://i
 ## Importing Materials and Styles
 
 Material are imported as a .3dm file. To import click on the chevron icon ![import project icon](https://i.imgur.com/U5BZp00.png) to open the file import dialog pictured below. Select your file and click OK.
-
-![file import dialog](https://i.imgur.com/1Wh129D.png)
 
 ## Editing Materials and Styles
 
