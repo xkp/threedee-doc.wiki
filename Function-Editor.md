@@ -32,7 +32,7 @@ The function editor tried to follow standard procedure regarding its mechanics. 
 * **To delete a node:** press "delete" while the node is selected or right click to show context menu.
 * **To move a node:** drag a single node or a selection.
 * **To select several nodes:** drag a rectangle from an empty area of the canvas.
-* **To select nodes on the same "branch": Click a node while holding the shift key.
+* **To select nodes on the same "branch":** Click a node while holding the shift key.
 * **To disable a node:** Right click to node to access the context menu, click on "Disable Node".
 
 ### working with connectors
