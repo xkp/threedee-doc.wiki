@@ -22,8 +22,6 @@ Create a project by clicking on the plus icon ![create project icon](https://i.i
 
 Projects are imported as a .3de file. To import click on the chevron icon ![import project icon](https://i.imgur.com/U5BZp00.png) to open the file import dialog pictured below. Select your file and click OK.
 
-![file import dialog](https://i.imgur.com/1Wh129D.png)
-
 ## Editing Projects
 
 Click on the central area of any project project tile such as the one shown as (3) in the [reference](#reference) section. 
