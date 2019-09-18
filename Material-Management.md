@@ -31,7 +31,7 @@ Create a material by clicking on the plus icon ![create material icon](https://i
 
 Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Style" on the context menu that pops. The style dialog will appear:
 
-![style dialog](https://i.imgur.com/bOSizwe.png)
+![style dialog](https://i.imgur.com/B0J2E4R.png)
 
 1. The style's name
 2. Type a name and click the plus sign or hit enter to add a class.
