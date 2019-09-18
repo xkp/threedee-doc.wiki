@@ -9,12 +9,12 @@
 5. The selector button for material mode. 
 6. The creation button for the current mode. In cases where more than a type of asset can be created a menu will appear.
 7. The import button for the current mode. A different file extension will be expected for each asset, please refer to the [file extension list](File-Extensions) page for more info.
-8. The search box will match the current tiles by name.
+8. The search box will filter the tiles by name.
 9. The settings button, see [Settings](#Settings)
 
 ## Introduction 
 
-This page allows the user to manage its high level assets which includes user's projects. Additionally, the user can manage a list of functions and materials that are shared among projects. The [reference](#Reference) section shows highlights and points of interest. Note that this page works in a single "mode" depending on user selection. The available modes are:
+This page allows the user to manage its high level assets which include the user's projects. Additionally, the user can manage a list of functions and materials that are shared among projects. The [reference](#Reference) section shows highlights and points of interest. Note that this page works in a single "mode" depending on user selection. The available modes are:
 
 * [Project Management](Project-Management)
 * [Function Management](Function-Management)
