@@ -30,7 +30,7 @@ Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a pro
 
 To access the results of a batch rendering operation click the folder icon ![batch results](https://i.imgur.com/OnDBjAs.png) on a project's tile to open the results dialog:
 
-![batch result dialog](https://i.imgur.com/7JZUrsR.png)
+![batch result dialog](https://i.imgur.com/UfDTT3S.png)
 
 1. The folder in the file system where the fbx files are generated.
 2. The name of the variation rendered, "-" means the original model.
