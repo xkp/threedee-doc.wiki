@@ -33,11 +33,11 @@ Repeat cuts try to accommodate several spaces on any input. In particular, the i
 
 ### Repeat By Amount
 
-When using this mode, the system will try to fit a fixed number of cuts regardless of the input size. It will still try to separate the primary spaces by a certain amount and any remaining space will be added to the beginning and end (margin) spaces. This is not of common use.
+When using this mode, the system will try to fit a fixed number of cuts regardless of the input size. It will still try to separate the primary spaces by a certain amount and any remaining space will be added to the beginning and end (margin) spaces. This is not of common use, but we've provided an example [here](Examples#example-repeat-by-amount).
 
 ### Repeat By Length
 
-When using this mode, the system will try to fit a variable number of cuts of variable lengths. The modeler will be in control of how the space is divided. The following dialog provides those options: 
+When using this mode, the system will try to fit a variable number of cuts of variable lengths. The modeler will be in control of how the space is divided. The following dialog provides those options and n example can be found [here](Examples#example-repeat-by-length). 
 
 ![repeat](https://i.imgur.com/ANNpgCt.png)   
 
