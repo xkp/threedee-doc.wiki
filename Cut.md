@@ -4,7 +4,7 @@ A cut instruction will make consecutive partitions to a planar face. Each cut wi
 
 ### Usage
 
-Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. 
+Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. See the [Tutorial](Examples#example-tutorial) for simple usage.
 
 ![reference](https://i.imgur.com/e4Uam1D.png)   
 
