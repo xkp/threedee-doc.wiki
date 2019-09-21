@@ -68,6 +68,23 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
+#### Select By Amount
+<table>
+  <tr>
+    <td ><img src="https://i.imgur.com/lCFSNbk.png"/></td>
+    <td>
+        A select operation that chooses one face randomly and redirects the rest through the else connector. Two extrudes were added at the end in order to verify the selection. Press "another" several times to see it vary.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Select-By-Amount.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Select-By-Amount.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
 
 
 
