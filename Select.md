@@ -8,12 +8,16 @@
 
 ## Introduction
 
-The select instruction will filter and re-route an input geometry into several outputs allowing custom processing for different spaces. The select instruction works in two modes: by label, which is by far the most used, faces are filtered (or selected) by their label.
+The select instruction will filter and re-route an input geometry into several outputs allowing custom processing for different spaces. The select instruction works has several modes of filtering.
 
-A second mode works by general condition matching and the outputs are sent over 2 different but standard outputs: "output" for the faces matching the conditions and "else" for those that doesn't. These 2 outputs can be added by clicking their respective buttons on the toolbar. 
+#### Select by Label
 
-This technique is useful when you have similar faces (usually from a previous label select) and you would like to discriminate by segment size or any other physical property. For instance: "out of these 10 faces select the ones that are bigger than 10x10".
+This is the most common mode and therefore the default one. The select instruction will take an arbitrary geometry and will filter it by label producing as many outputs as labels the user specify. Each result face set can be processed separately. An example can be found [here](Examples#Tutorial).
 
-### Output limits 
+#### Select by Conditions
 
-Another way to separate a set of primitives is by doing it randomly. You may direct the select instruction to output a certain number of faces and send the rest over the "else" output. This functionality is currently located in the "Advanced" tab.
+This mode allows the user to filter geometric primitives based on their characteristics. So far we can filter based on specific edges on a face. We can request the existence of edges of specific sizes and of certain topology. Under this mode, input will be filtered out of 2 outputs: "output" and "else", that contains the primitives that match and those who doesn't, respectively. You can find and example [here](Examples#Select-By-Condition).
+
+#### Select by Amount
+
+This mode allows the user to filter geometric primitives into a set containing a certain amount of primitives and the rest. Which primitives go into each set is selected randomly. Under this mode, input will be filtered out of 2 outputs: "output" and "else" each representing the corresponding set. You can find and example [here](Examples#Select-By-Amount).
