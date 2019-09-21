@@ -6,7 +6,7 @@
 2. The project's available actions via menu.
 3. The project's screenshot or a project icon, clicking this area will open the editor.
 4. The Batch Render button, see [Batch Render](Batch-Render).
-5. The Batch Result button, see [Batch Render Results](Batch-Render#Results).
+5. The Batch Result button, see [Batch Render Results](batch-render#results).
 6. Export action, will open a dialog asking for the destination file to be saved as a copy of the selected project.
 7. Clone action, will open a dialog asking for the new project's name that will be a copy of the selected project.
 8. Remove action, will delete the project after confirmation.

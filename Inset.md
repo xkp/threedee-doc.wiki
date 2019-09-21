@@ -11,7 +11,7 @@
 
 The inset instruction will take a planar surface and create a new geometry at which center is a scaled version of the original face (referred as result) and a quad for each segment filling up the remaining space (sides). Another way to look at it is: each segment is pushed inwards to create the result. The amount of the inset is a random positive number between value ([1](#reference)) and range ([2](#reference)).
 
-Insets are especially useful when dealing with complex geometry. An example can be found [here](Examples#Basic-Inset).
+Insets are especially useful when dealing with complex geometry. An example can be found [here](examples#basic-inset).
 
 ## Merging adjacent faces 
 

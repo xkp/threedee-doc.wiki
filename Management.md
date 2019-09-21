@@ -10,7 +10,7 @@
 6. The creation button for the current mode. In cases where more than a type of asset can be created a menu will appear.
 7. The import button for the current mode. A different file extension will be expected for each asset, please refer to the [file extension list](File-Extensions) page for more info.
 8. The search box will filter the tiles by name.
-9. The settings button, see [Settings](#Settings)
+9. The settings button, see [Settings](#settings)
 
 ## Introduction 
 

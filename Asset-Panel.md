@@ -2,29 +2,29 @@
 
 ![reference](https://i.imgur.com/tXL8NsO.png)   
 
-1. The [Variation](#Variations) tab
-2. The [Label](#Labels) tab
-3. The [Profile](#Profiles) tab
-4. The [Function](#Functions) tab
-5. The [Material](#Materials) tab
+1. The [Variation](#variations) tab
+2. The [Label](#labels) tab
+3. The [Profile](#profiles) tab
+4. The [Function](#functions) tab
+5. The [Material](#materials) tab
 6. The asset's name
 7. The asset's actions
 8. Add and asset
-9. Link to the [configuration dialog](#Configuration-Dialog)
+9. Link to the [configuration dialog](#configuration-dialog)
 
 # Introduction
 
-The asset panel manages the artifacts needed for the code to properly execute. The assets are organized in a tree structure represented visually as ab "accordion" where clicking a tab opens its contents. The open tabs, such as the material tab opened in the [reference](#Reference), provide common mechanisms to manage the particular asset. They can be added using the button ([8](#Reference)), the name of the asset is displayed in ([6](#Reference)) and a set of actions ([7](#Reference)). For more in-depth management, ([9](#Reference)) open a separate dialog.
+The asset panel manages the artifacts needed for the code to properly execute. The assets are organized in a tree structure represented visually as ab "accordion" where clicking a tab opens its contents. The open tabs, such as the material tab opened in the [reference](#reference), provide common mechanisms to manage the particular asset. They can be added using the button ([8](#reference)), the name of the asset is displayed in ([6](#reference)) and a set of actions ([7](#reference)). For more in-depth management, ([9](#reference)) open a separate dialog.
 
 Also common among assets is a mechanism of hiding assets without deleting them in order to keep the work space clean. Most assets are never deleted and can be restored to the asset tree from the configuration dialog. To hide an asset click on its "eye" action.
 
 The following assets are available:
 
-* [Variations](#Variations)
-* [Labels](#Labels)
-* [Profiles](#Profiles)
-* [Functions](#Functions)
-* [Materials](#Materials)
+* [Variations](#variations)
+* [Labels](#labels)
+* [Profiles](#profiles)
+* [Functions](#functions)
+* [Materials](#materials)
 
 ## Variations
 

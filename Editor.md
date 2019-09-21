@@ -16,7 +16,7 @@
 
 The threedee.io editor manages the complex graph of information that makes a threedee model. As a procedural modeler, the editor manages all the metadata associated with the "procedure" of creating 3D structures. Simplistically, we can separate this metadata in code and assets. The code is a graph of geometric operations that progressively transform an initial geometry into a complex 3D model. These operation may use one or more assets. Together we refer to it as "function".
 
-To manage this function, the editor is organized in the traditional 3 pane layout. All assets are managed by an [asset tree](Asset-Panel) located to the left ([6](#Reference)), a [main editor](#Main-Editor) in the middle ([5](#Reference)) and a context dependent pane to the right ([7](#Reference)). A toolbar on top ([4](#Reference)) offers context aware actions for the current selection.
+To manage this function, the editor is organized in the traditional 3 pane layout. All assets are managed by an [asset tree](asset-panel) located to the left ([6](#reference)), a [main editor](#main-editor) in the middle ([5](#reference)) and a context dependent pane to the right ([7](#reference)). A toolbar on top ([4](#reference)) offers context aware actions for the current selection.
 
 The editor stacks user actions as they are performed. For instance, when working on the code; a user might need to edit an asset which editor will appear on the main area. The new editor is stacked on top of the existing one and, once closed, will return the user to the previous task.
 

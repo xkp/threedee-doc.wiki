@@ -16,11 +16,11 @@ Extrude has three modes ([1](#reference)) that determine how to select the profi
 
 #### Extrude by Label
 
-Each segment will be extruded by the profile specified by its label. Note that for each profile a label is created of the same name. A minimal example [here](Examples#Extrude-By-Label). This is the most common operation and therefore the default.
+Each segment will be extruded by the profile specified by its label. Note that for each profile a label is created of the same name. A minimal example [here](examples#extrude-by-label). This is the most common operation and therefore the default.
 
 #### Extrude by Profile
 
-All segments will be extruded by the specified profile. A minimal example [here](Examples#Extrude-By-Profile).
+All segments will be extruded by the specified profile. A minimal example [here](examples#extrude-by-profile).
 
 #### Extrude by Amount
 

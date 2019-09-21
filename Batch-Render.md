@@ -2,15 +2,15 @@
 
 ![project management reference](https://i.imgur.com/EVmIKZ3.png)
 
-1. The batch render button as described in [Batch Rendering](#Batch-Rendering)
-2. The batch results button as described in [Batch Results](#Batch-Results)
+1. The batch render button as described in [Batch Rendering](#batch-rendering)
+2. The batch results button as described in [Batch Results](#batch-results)
 3. The batch cancel button, a user may cancel any rendering job at any time.
 4. The batch progress scrollbar showing visual progress of a batch job.
 5. The batch progress scrollbar's hint showing numerical progress of a batch job. 
 
 ## Introduction
 
-Batch rendering is the process by which variations of a threedee model are produced. The resulting models will be produced in standard fbx format and be available as soon as produced. See [Batch Results](#Batch-Results).
+Batch rendering is the process by which variations of a threedee model are produced. The resulting models will be produced in standard fbx format and be available as soon as produced. See [Batch Results](#batch-results).
 
 ## Batch Rendering
 

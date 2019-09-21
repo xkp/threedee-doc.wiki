@@ -12,14 +12,14 @@
 
 ## Introduction
 
-While the [Asset Panel](Asset-Panel) manages assets, code is managed using the function editor. The code is organized as a connected graph of instructions, each represented as a visual node ([1](#reference)). Each node contains inputs ([2](#reference)) and outputs ([3](#reference)) through which geometry moves until all reachable instructions are executed and the result is the function's resulting geometry.
+While the [Asset Panel](asset-panel) manages assets, code is managed using the function editor. The code is organized as a connected graph of instructions, each represented as a visual node ([1](#reference)). Each node contains inputs ([2](#reference)) and outputs ([3](#reference)) through which geometry moves until all reachable instructions are executed and the result is the function's resulting geometry.
 
 The following topics will be discussed in following sections:
 
-* [Managing Instructions](#Managing-Instructions)
-* [Creating Instructions](#Creating-Instructions)
-* [Creating Functions](#Creating-Functions)
-* [Copy Paste](#Copy-Paste)
+* [Managing Instructions](#managing-instructions)
+* [Creating Instructions](#creating-instructions)
+* [Creating Functions](#creating-functions)
+* [Copy Paste](#copy-paste)
 
 ## Managing Instructions
 

@@ -2,7 +2,7 @@
 
 Functions are the central unit of processing in threedee. As in any procedural 3d modeler, the idea is to describe *how* a model is built instead of actually building the model out of vertices, edges and faces. A threedee function is a combination of assets and code whose job is to transform an input (often a plain drawing) into the desired 3d model.
 
-For instance, the process of building a simple house can be described as: start with a plot, make some cuts to it to define the living spaces (yard, main house, chimney, backyard), then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all. See the [tutorial](#Tutorial) for an example of such a house.
+For instance, the process of building a simple house can be described as: start with a plot, make some cuts to it to define the living spaces (yard, main house, chimney, backyard), then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all. See the [tutorial](#tutorial) for an example of such a house.
 
 Each step (or instruction) builds on the results of the previous one. In threedee, we represent instructions as visual nodes (see [Function Editor](Function-Editor)) each with inputs and outputs. Those are connected to each other forming the instruction graph whose execution builds procedural 3d models. At the root of such graph is an special instruction "input" which receives the initial geometry (the plot in the house example) and from there on, any instructions whose input is fulfilled gets executed.
 
@@ -16,7 +16,7 @@ Finally, the objective of a procedural modeler is to be able to generate differe
 * structural variations: the may choose among different structural options, for instance, different doors to fill a space or several garden designs.
 * material variations: we've build an style system so each rendering may have a distinct, yet coherent, set of materials.
 
-In the rest of this page we will present a [step by step tutorial](#Tutorial), but for more in-depth information you can check this links:
+In the rest of this page we will present a [step by step tutorial](#tutorial), but for more in-depth information you can check this links:
 
 * [Function Editor](Function-Editor)
 * [Asset Panel](Asset-Panel)
@@ -27,12 +27,12 @@ In the rest of this page we will present a [step by step tutorial](#Tutorial), b
 
 For this tutorial we will build the house with chimney used to illustrate threedee on the introduction page. This example presents the user with the simple loop used anywhere in modeling: Cut/Select/Extrude. The combination of these three instructions will provide most of the static modeling in threedee. Download the tutorial from [here](files/Chimney.3de "Tutorial 1"): https://github.com/xkp/threedee-doc/wiki/files/Chimney.3de.
 
-* [Input](#Input)
-* [Blueprint](#Blueprint)
-* [Elevation](#Elevation)
-* [Selection](#Selection)
-* [Extrusion](#Extrusion)
-* [Repeating the process](Repeating-the-process)
+* [Input](#input)
+* [Blueprint](#blueprint)
+* [Elevation](#elevation)
+* [Selection](#selection)
+* [Extrusion](#extrusion)
+* [Repeating the process](repeating-the-process)
 
 ### Input
 

@@ -8,7 +8,7 @@
     * [Asset Panel](Asset-Panel)
     * [Function Editor](Function-Editor)
 * [Modeling](Modeling)
-    * [Tutorial](Modeling#Tutorial)
+    * [Tutorial](Modeling#tutorial)
     * [Instructions](Instructions)
         * [Cut](Cut)
         * [Select](Select)

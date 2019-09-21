@@ -4,8 +4,8 @@
 
 1. The material or style's name.
 2. The material or style's available actions via menu.
-3. The style icon, clicking this area will open the [style](#Creating-Styles) dialog.
-4. The material's colored icon, clicking this area will open the [material](#Creating-Materials) dialog.
+3. The style icon, clicking this area will open the [style](#creating-styles) dialog.
+4. The material's colored icon, clicking this area will open the [material](#creating-materials) dialog.
 5. Click to export the material or style as a .3dm file.
 6. Click to clone the material or style, a dialog asking for a new name will appear.
 7. Click to delete the material or style.
@@ -46,5 +46,5 @@ Material are imported as a .3dm file. To import click on the chevron icon ![impo
 
 ## Editing Materials and Styles
 
-Click on the central area of any style or material tile such as the one shown as (3) in the [Reference](#Reference) section. The [material](#Creating-Materials) and [style](#Creating-Styles) dialogs will appear on editing mode.
+Click on the central area of any style or material tile such as the one shown as (3) in the [Reference](#reference) section. The [material](#creating-materials) and [style](#creating-styles) dialogs will appear on editing mode.
 
