@@ -119,6 +119,23 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
+#### Basic Inset
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/BaogLgf.png"/></td>
+    <td>
+        An inset operation over an irregular geometry. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
 
 
 
