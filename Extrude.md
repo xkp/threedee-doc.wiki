@@ -18,14 +18,13 @@ Extrude has three modes ([1](#reference)) that determine how to select the profi
 
 Each segment will be extruded by the profile specified by its label. Note that for each profile a label is created of the same name. A minimal example [here](Examples#Extrude-By-Label). This is the most common operation and therefore the default.
 
-#### Extrude by Amount
-
-All profiles will be vertical, topping up at the specified amount. The height of the extrusion can be controlled by range or by variable. A minimal example [here](Examples#Extrude-By-Amount).
-
 #### Extrude by Profile
 
 All segments will be extruded by the specified profile. A minimal example [here](Examples#Extrude-By-Profile).
 
+#### Extrude by Amount
+
+All profiles will be vertical, topping up at the specified amount. The height of the extrusion can be controlled by range or by variable. This is the simplest form of the instruction.
 
 ## Merging adjacent faces
 
