@@ -2,6 +2,16 @@
 
 In this page you will find an incomplete and ever growing list of examples to help you master threedee techniques.
 
+* [Tutorial](#Tutorial)
+* [Repeat By Amount](#Repeat-By-Amount)
+* [Repeat By Length](#Repeat-By-Length)
+* [Select By Condition](#Select-By-Condition)
+* [Extrude by Profile](#Extrude-by-Profile)
+* [Extrude by Label](#Extrude-by-Label)
+* [Basic Inset](#Basic-Inset)
+* [Random Rename](#Random-Rename)
+* [Basic If](#Basic-If)
+
 #### Tutorial
 <table>
   <tr>
