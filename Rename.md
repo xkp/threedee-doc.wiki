@@ -12,4 +12,4 @@ A rename instruction will return the same geometry in its input with new labels.
 
 ## Randomizing 
 
-It is possible to assign one of multiples labels to a single source. To achieve this simply specify the same source multiple times with different targets. By doing so for every input face or label tagged with a the source label, a random target label will be chosen. 
+It is possible to assign one of multiples labels to a single source. To achieve this simply specify the same source multiple times with different targets. By doing so for every input face or label tagged with a the source label, a random target label will be chosen. An example of this can be found [here](Examples#Random-Rename).
