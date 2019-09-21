@@ -2,7 +2,7 @@
 
 In this page you will find an incomplete and ever growing list of examples to help you master threedee techniques.
 
-### Tutorial
+#### Tutorial
 <table>
   <tr>
     <td><img src="https://i.imgur.com/LJmc4YV.png"/></td>
@@ -17,7 +17,7 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
-### Repeat By Amount
+#### Repeat By Amount
 <table>
   <tr>
     <td ><img src="https://i.imgur.com/y3FRuZL.png"/></td>
@@ -34,7 +34,7 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
-### Repeat By Length
+#### Repeat By Length
 <table>
   <tr>
     <td ><img src="https://i.imgur.com/RCZO8lS.png"/></td>
@@ -50,5 +50,25 @@ In this page you will find an incomplete and ever growing list of examples to he
     </td>
   </tr>
 </table>
+
+#### Select By Condition
+<table>
+  <tr>
+    <td ><img src="https://i.imgur.com/ouBf7yL.png"/></td>
+    <td>
+        A select operation that finds the largest spaces available by looking for large edges labeled "east". An extrude is added at the end in order to verify the selection.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Select-By-Condition.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Select-By-Condition.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+
+
 
 
