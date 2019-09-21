@@ -3,7 +3,7 @@
 In this page you will find an incomplete and ever growing list of examples to help you master threedee techniques.
 
 * [Tutorial](#Tutorial)
-* [Repeat By Amount](#Repeat-By-Amount)
+* [Repeat By Amount](#repeat-by-amount)
 * [Repeat By Length](#Repeat-By-Length)
 * [Select By Condition](#Select-By-Condition)
 * [Extrude by Profile](#Extrude-by-Profile)
