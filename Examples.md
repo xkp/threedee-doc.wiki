@@ -85,6 +85,39 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
+#### Extrude by Profile
+<table>
+  <tr>
+    <td ><img src="https://i.imgur.com/YZmRoPZ.png"/></td>
+    <td>
+        An extrude operation based on a single profile.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Profile.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Profile.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+#### Extrude by Label
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/uLD6PpF.png"/></td>
+    <td>
+        An extrude operation mixing 2 profiles.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Label.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Label.3de
+        </a> 
+    </td>
+  </tr>
+</table>
 
 
 
