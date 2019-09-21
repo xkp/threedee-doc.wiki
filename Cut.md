@@ -4,7 +4,7 @@ A cut instruction will make consecutive partitions to a planar face. Each cut wi
 
 ### Usage
 
-Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. See the [Tutorial](Examples#user-content-example-tutorial) for simple usage.
+Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. See the [Tutorial](Examples#Tutorial) for simple usage.
 
 ![reference](https://i.imgur.com/e4Uam1D.png)   
 
@@ -33,11 +33,11 @@ Repeat cuts try to accommodate several spaces on any input. In particular, the i
 
 ### Repeat By Amount
 
-When using this mode, the system will try to fit a fixed number of cuts regardless of the input size. It will still try to separate the primary spaces by a certain amount and any remaining space will be added to the beginning and end (margin) spaces. This is not of common use, but we've provided an example [here](Examples#user-content-example-repeat-by-amount).
+When using this mode, the system will try to fit a fixed number of cuts regardless of the input size. It will still try to separate the primary spaces by a certain amount and any remaining space will be added to the beginning and end (margin) spaces. This is not of common use, but we've provided an example [here](Examples#Repeat-By-Amount).
 
 ### Repeat By Length
 
-When using this mode, the system will try to fit a variable number of cuts of variable lengths. The modeler will be in control of how the space is divided. The following dialog provides those options and n example can be found [here](Examples#user-content-example-repeat-by-length). 
+When using this mode, the system will try to fit a variable number of cuts of variable lengths. The modeler will be in control of how the space is divided. The following dialog provides those options and n example can be found [here](Examples#Repeat-By-Length). 
 
 ![repeat](https://i.imgur.com/ANNpgCt.png)   
 
