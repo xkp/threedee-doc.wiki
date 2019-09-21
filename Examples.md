@@ -54,7 +54,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 #### Select By Condition
 <table>
   <tr>
-    <td ><img src="https://i.imgur.com/ouBf7yL.png"/></td>
+    <td ><img src="https://i.imgur.com/ouBf7yL.png" width="300"/></td>
     <td>
         A select operation that finds the largest spaces available by looking for large edges labeled "east". An extrude is added at the end in order to verify the selection.
     </td>
