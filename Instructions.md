@@ -5,6 +5,8 @@ In this page we will provide a brief introduction of each of each of threedee's 
 * [Extrude](Extrude)
 * [Inset](Inset)
 * [Choose](Choose)
+* [Merge](Merge)
 * [Rename](Rename)
 * [Level of detail](Lod)
 * [If](If)
+* [Loop](Loop)
