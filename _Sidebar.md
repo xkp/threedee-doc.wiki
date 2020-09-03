@@ -19,4 +19,5 @@
         * [Rename](Rename)
         * [Level of Detail](Lod)
         * [If](If)
+        * [Loop](Loop)
     * [Examples](Examples)
