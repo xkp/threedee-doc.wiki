@@ -15,6 +15,7 @@
         * [Extrude](Extrude)
         * [Inset](Inset)
         * [Choose](Choose)
+        * [Merge](Merge)
         * [Rename](Rename)
         * [Level of Detail](Lod)
         * [If](If)
