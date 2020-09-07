@@ -10,11 +10,11 @@
 6. Click to clone the material or style, a dialog asking for a new name will appear.
 7. Click to delete the material or style.
 
-Materials provide users with a way to color their geometries. Our product offers a purposely simple material system and concentrates the effort on *randomizing* materials. For this we offer the concept of style which was inspired by cascading style sheets (css) in web development. 
+Materials provide you with a way to color your geometries. You can use our simple material system and let us generate, for you, an infinite variety of possible materials. This whole process is encompassed in a style which is inspired by styles found in CSS (cascading style sheets). 
 
-A style pairs a name (class, in css), such as "glass" with several materials. When an style is applied to a particular variation, a single random material is chosen for each class and applied into any geometry with said class. The result is a 3d model with distinct materials. All materials in a single style should match among themselves so each combination is appropriate (or good looking) for any variation. A user will end up with several styles that can be applied to any model as long as a naming convention is followed.
+A style pairs a name (class, in css), such as "glass" with several materials. When an style is applied to a particular variation, a single random material is chosen for each class and applied into any geometry with said class. This ensures you get a 3d model with distinct materials. All materials in a single style should match among themselves so each combination is appropriate (or good looking) for any variation. You will end up with several styles that can be applied to any model that matches your naming convention.
 
-We differ from most 3D modeling software in that we do not provide a complicated, feature rich material system. We felt there were too many of those to invent a new one. Instead, we have chosen to work with third party systems such as 3D Studio Max, Unity, etc. This will work by specifying enough information in our materials to be able to substitute them for "real" materials defined in third party rendering backends that are supported.
+The simple material system uniquely enables you to work with your favorite material system, such as 3D Studio Max, Unity, etc, rather than forcing to you to learn yet another proprietary material system. You'll find there is always enough information to allow you to integrate your favorite supported rendering back-end.
 
 ## Creating Materials
 
