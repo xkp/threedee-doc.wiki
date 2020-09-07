@@ -14,7 +14,9 @@
 
 ## Introduction 
 
-This page allows the user to manage its high level assets which include the user's projects. Additionally, the user can manage a list of functions and materials that are shared among projects. The [reference](#Reference) section shows highlights and points of interest. Note that this page works in a single "mode" depending on user selection. The available modes are:
+This page allows you to manage your high level assets: functions, materials, and even other projects. The [reference](#Reference) section shows highlights and points of interest. 
+
+This page works in a single "mode" depending on your selection:
 
 * [Project Management](Project-Management)
 * [Function Management](Function-Management)
@@ -22,4 +24,4 @@ This page allows the user to manage its high level assets which include the user
 
 ## Settings
 
-When clicking the settings buttons (9), a dialog will appear asking for the local folder where your files will be stored. A user might maintain as many different folders as needed, a history of such folders will be kept.
+When clicking the settings buttons (9), a dialog will appear asking for the local folder where your files will be stored. You may maintain as many different folders in whatever hierarchy you want. You also have a history of those folders saved.
