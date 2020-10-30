@@ -26,8 +26,14 @@ The viewer controls are:
 The following topics will be discussed in following sections:
 
 * [Render Toolbar](#Render-Toolbar)
-* [Creating Instructions](#creating-instructions)
-* [Creating Functions](#creating-functions)
-* [Copy Paste](#copy-paste)
+* [Right Pane](#Right-Pane)
 
-## Managing Instructions
+## Render Toolbar
+
+The render toolbar is split into: [editor toolbar](#editor-toolbar) [(1)](#reference), [variation toolbar](#variation-toolbar) [(2)](#reference), [view mode toolbar](#view-mode-toolbar) [(3)](#reference) and [miscellaneous toolbar](#miscellaneous-toolbar) [(4)](#reference).
+
+### Editor Toolbar
+
+This toolbar implements some common operations of threedee editor: close the editor and save the rendering state. Note that saving in the case applies to the variation being rendered. When a user uses the [another](#variation-toolbar) button thus generating a new variation he or she will have the option of keeping the original or choosing the current with the first two buttons. Subsequent renderings will remember the choice.
+
+A third button ![save variation button](https://i.imgur.com/LyRiv0L.png) will keep the current seed and instead save the current rendering as a variation in the asset panel.
