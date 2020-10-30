@@ -1,16 +1,18 @@
 ## Reference
 
-![reference](https://i.imgur.com/tXL8NsO.png)   
+![reference](https://i.imgur.com/C2demo9.png)   
 
-1. The [Variation](#variations) tab
-2. The [Label](#labels) tab
-3. The [Profile](#profiles) tab
-4. The [Function](#functions) tab
-5. The [Material](#materials) tab
-6. The asset's name
-7. The asset's actions
-8. Add and asset
-9. Link to the [configuration dialog](#configuration-dialog)
+1. Project name, clicking it will open the [options dialog](#Options-Dialog).
+2. Variable accessor, opens the [variable dialog](#variable-dialog)
+3. The [Variation](#variations) tab
+4. The [Label](#labels) tab
+5. The asset's name
+6. The asset's actions
+7. Add and asset
+8. Link to the [configuration dialog](#configuration-dialog)
+9. The [Profile](#profiles) tab
+10. The [Function](#functions) tab
+11. The [Material](#materials) tab
 
 # Introduction
 
