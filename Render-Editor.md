@@ -56,3 +56,14 @@ This toolbar controls the shading of the polygons displayed on the editor. It al
 * ![orbit](https://i.imgur.com/shoQuEp.png): Orbit: constantly rotates the model around the Y axis, good for contemplating one's skill.
 * ![export](https://i.imgur.com/roQhgc2.png): Export: it downloads a development version of the model, the geometry in these models is largely repeated and possibly inconsistent, shouldn't be used in production.
 
+## Right Pane
+
+This pane [(6, 7, 8)](#reference) provides additional information about the rendering process and the user's selection. A info pane [(6)](#reference) will display stats once the rendering is finished. Note that this stats will differ from the production model. A selection pane [(7)](#reference) tracks the current selection, displaying labels and length when edges are selected. When faces are, it allos to chance either the material or the material class directly.
+
+Lastly, a results pane [(8)](#reference) display a list of all executed instructions. For each instruction, an icon and a name are displayed along with a mini-toolbar ![instruction toolbar](https://i.imgur.com/xmygTh1.png) that displays potential errors 
+
+ 
+
+
+
+
