@@ -37,12 +37,12 @@ how many physical threads are to be used when rendering, the more the quicker th
 
 To access the results of a batch rendering operation click the folder icon ![batch results](https://i.imgur.com/OnDBjAs.png) on a project's tile to open the results dialog:
 
-![batch result dialog](https://i.imgur.com/UfDTT3S.png)
+![batch result dialog](https://i.imgur.com/N6Qav8E.png)
 
-1. The folder in the file system where the fbx files are generated.
-2. The name of the variation rendered, "-" means the original model.
-3. The seed of the rendered files, which is equal to its file name. You can copy this value to render the same variation again.
-4. The number of errors encountered when rendering the file. Errors do not necessarily mean the model is wrong as some might be expected.  
+1. Open folder in the file system where the fbx files are generated.
+2. Copy folder path to clipboard.
+3. Show folder path.
+4. Result toolbar: shows error and allow to copy seed information to the clipboard.
 
 ## Triangulation
 
