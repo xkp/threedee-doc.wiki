@@ -24,7 +24,20 @@ Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a pro
 4. Variation list: All variations selected by the user will appear in the list, different number of fbx files can be rendered for any variation.
 5. Style selector: The material styles to be used in the rendering process, if multiple styles are specified a random one will be selected for any particular fbx file.
 6. Level of detail selector: threedee models might contain information on how to render on multiple quality levels. 
-7. Thread count selector: how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
+7. Thread count selector: See [Performance](#Performance)
+8. Triangulation selector: See [Triangulation](#Triangulation)
+9. Per job multithread: See [Performance](#Performance)
+10. Default mapping selector: See [Texture Mapping](#Texture-Mapping)
+11. Default mapping orientation: See [Texture Mapping](#Texture-Mapping)
+12. Save as default button: Saves the current configuration for future use.
+
+how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
+
+## Triangulation
+
+By default, threedee produces n-gons as its output, most likely quads. This selector will allow for different triangulations. The options are:
+
+
 
 ## Batch Results
 
