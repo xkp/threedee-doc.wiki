@@ -16,7 +16,7 @@
 
 # Introduction
 
-The asset panel manages the artifacts needed for the code to properly execute. The assets are organized in a tree structure represented visually as ab "accordion" where clicking a tab opens its contents. The open tabs, such as the material tab opened in the [reference](#reference), provide common mechanisms to manage the particular asset. They can be added using the button ([8](#reference)), the name of the asset is displayed in ([6](#reference)) and a set of actions ([7](#reference)). For more in-depth management, ([9](#reference)) open a separate dialog.
+The asset panel manages the artifacts needed for the code to properly execute. The assets are organized in a tree structure represented visually as an "accordion" where clicking a tab opens its contents. The open tabs, such as the labels tab opened in the [reference](#reference), provide common mechanisms to manage the particular asset. They can be added using the button ([7](#reference)), the name of the asset is displayed in ([5](#reference)) and a set of actions ([6](#reference)). For more in-depth management, ([8](#reference)) open a separate dialog.
 
 Also common among assets is a mechanism of hiding assets without deleting them in order to keep the work space clean. Most assets are never deleted and can be restored to the asset tree from the configuration dialog. To hide an asset click on its "eye" action.
 
@@ -36,13 +36,13 @@ Some other variations can be produced with new sketches, where a more nuanced dr
 
 ### actions
 
-* edit: it will open a drawing editor where the variation sketch can be edited.
-* hide: it hill hide the asset.
-* render: it will render the variation.
+* **edit**: it will open a drawing editor where the variation sketch can be edited.
+* **hide**: it hill hide the asset.
+* **render**: it will render the variation.
 
 ## Labels
 
-Labels are a fundamental part in threedee. For anything to work the system must know what is what, for instance, when ready to populate a facade, the system must know which faces are intended to be a facade. Therefore, faces and edges must be tagged with a correct label. 
+Labels are a fundamental part in threedee. For anything to work the system must know what is what, for instance, when ready to populate a façade, the system must know which faces are intended to be a façade. Therefore, faces and edges must be tagged with a correct label. 
 
 Label assignment can happen in many ways depending on the instruction that produces the geometry. For instance, when extruding profiles, each profile segment can be assigned a label so every face produced by that segment carries such label. On drawing editors the "assign" action is used to tag the current selection with the corresponding label.
 
@@ -50,9 +50,9 @@ In many cases, the system would automatically assign predefined labels to edges,
 
 ### actions
 
-* edit: it will open a dialog allowing the user to edit or create labels.
-* hide: it hill hide the asset.
-* assign: it will assign the label to the selection on the current editor.
+* **edit**: it will open a dialog allowing the user to edit or create labels.
+* **hide**: it hill hide the asset.
+* **assign**: it will assign the label to the selection on the current editor.
 
 ## Profiles
 
@@ -66,9 +66,9 @@ Overhangs, defined as profiles which segments move both up and down are not yet 
 
 ### actions
 
-* edit: it will open the profile editor.
-* hide: it hill hide the asset.
-* assign: it will assign the profile to the selection on the current editor.
+* **edit**: it will open the profile editor.
+* **hide**: it hill hide the asset.
+* **assign**: it will assign the profile to the selection on the current editor.
 
 ## Functions
 
@@ -78,9 +78,9 @@ The function in the asset list can be internal or imported. Internal functions a
 
 ### actions
 
-* edit: it will change whole editor to edit the selected function, will not be visible for imported functions.
-* hide: it hill hide the asset.
-* delete: it will remove the function from your project. This operation can not be undone.
+* **edit**: it will change whole editor to edit the selected function, will not be visible for imported functions.
+* **hide**: it hill hide the asset.
+* **delete**: it will remove the function from your project. This operation can not be undone.
 
 ## Materials
 
@@ -88,9 +88,9 @@ Materials provide color information on geometric primitives. A reference can be 
  
 ### actions
 
-* edit: it will change whole editor to edit the selected function, will not be visible for imported functions.
-* hide: it hill hide the asset.
-* delete: it will remove the function from your project. This operation applied only to styles and can not be undone.
+* **edit**: it will change whole editor to edit the selected function, will not be visible for imported functions.
+* **hide**: it hill hide the asset.
+* **delete**: it will remove the function from your project. This operation applied only to styles and can not be undone.
 
 ## Configuration Dialog
 
