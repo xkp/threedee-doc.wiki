@@ -49,3 +49,10 @@ This toolbar controls the shading of the polygons displayed on the editor. It al
 * ![wireframe](https://i.imgur.com/wprKyek.png): Wireframe.
 * ![label](https://i.imgur.com/srWqL5n.png) Labels: each face will show the color of the label applied to it.
 * ![materials](https://i.imgur.com/RdB8H8V.png) Materials: each face will display the color of it's assigned material or a disturbing magenta if no material is assigned.
+
+### Miscellaneous Toolbar
+
+* ![screenshot](https://i.imgur.com/XuDsPyI.png): Screenshot: takes and stores a picture of the current render that will be used as your project's thumbnail.
+* ![orbit](https://i.imgur.com/shoQuEp.png): Orbit: constantly rotates the model around the Y axis, good for contemplating one's skill.
+* ![export](https://i.imgur.com/roQhgc2.png): Export: it downloads a development version of the model, the geometry in these models is largely repeated and possibly inconsistent, shouldn't be used in production.
+
