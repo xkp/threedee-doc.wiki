@@ -109,5 +109,5 @@ Basic rendering configuration:
 ![options dialog](https://i.imgur.com/WxyxqHR.png)   
 
 1. Whether or not use multiple threads to perform calculations. Speeds up rendering considerably.
-2- Selects the level of detail to render in.
-3- Shows and edits the seed for the current render. 
+2. Selects the level of detail to render in.
+3. Shows and edits the seed for the current render. 
