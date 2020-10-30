@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/jHi3qKB.png)   
+![reference](https://i.imgur.com/sJVy1kO.png)   
 
 1. Click the logo button to bring up the last render, no processing is performed.
 2. Click the logo text to go back to the management page.
