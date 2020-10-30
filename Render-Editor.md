@@ -60,7 +60,7 @@ This toolbar controls the shading of the polygons displayed on the editor. It al
 
 This pane [(6, 7, 8)](#reference) provides additional information about the rendering process and the user's selection. A info pane [(6)](#reference) will display stats once the rendering is finished. Note that this stats will differ from the production model. A selection pane [(7)](#reference) tracks the current selection, displaying labels and length when edges are selected. When faces are, it allos to chance either the material or the material class directly.
 
-Lastly, a results pane [(8)](#reference) display a list of all executed instructions. For each instruction, an icon and a name are displayed along with a mini-toolbar ![instruction toolbar](https://i.imgur.com/xmygTh1.png) that displays potential errors 
+Lastly, a results pane [(8)](#reference) display a list of all executed instructions. For each instruction, an icon and a name are displayed along with a mini-toolbar ![instruction toolbar](https://i.imgur.com/9gYmacV.png) that displays potential errors, allows to hide/show the instruction's geometry and locates the instruction in the [Function Editor](Function-Editor), respectively. 
 
  
 
