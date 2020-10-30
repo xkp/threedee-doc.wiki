@@ -8,7 +8,7 @@ Texture mapping is applied at the material level, as each material may decide it
 
 1. Mapping method: only ["unfold"](#Unfold) is valid
 2. Mapping orientation: How to orient the texture, it allows for any label or the special values "uv-horizontal" and "uv-vertical" that orient textures to the ground plane or the front plane, respectively.
-3- Mapping scale: am additional scale that is multiplied to the original results.
+3. Mapping scale: am additional scale that is multiplied to the original results.
 
 ## Unfold
 
