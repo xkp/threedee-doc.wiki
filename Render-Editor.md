@@ -37,3 +37,15 @@ The render toolbar is split into: [editor toolbar](#editor-toolbar) [(1)](#refer
 This toolbar implements some common operations of threedee editor: close the editor and save the rendering state. Note that saving in the case applies to the variation being rendered. When a user uses the [another](#variation-toolbar) button thus generating a new variation he or she will have the option of keeping the original or choosing the current with the first two buttons. Subsequent renderings will remember the choice.
 
 A third button ![save variation button](https://i.imgur.com/LyRiv0L.png) will keep the current seed and instead save the current rendering as a variation in the asset panel.
+
+### Variation Toolbar
+
+This toolbar contains a single button and it changes the current seed, triggering a new render. A seed is a number that, together with a polygonal input, identify a single variation. This is the coolest button in all the app.
+
+### View Mode Toolbar
+
+This toolbar controls the shading of the polygons displayed on the editor. It allows three modes:
+
+* ![wireframe](https://i.imgur.com/wprKyek.png): Wireframe.
+* ![label](https://i.imgur.com/srWqL5n.png) Labels: each face will show the color of the label applied to it.
+* ![materials](https://i.imgur.com/RdB8H8V.png) Materials: each face will display the color of it's assigned material or a disturbing magenta if no material is assigned.
