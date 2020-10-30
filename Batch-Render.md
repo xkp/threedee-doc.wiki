@@ -33,12 +33,6 @@ Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a pro
 
 how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
 
-## Triangulation
-
-By default, threedee produces n-gons as its output, most likely quads. This selector will allow for different triangulations. The options are:
-
-
-
 ## Batch Results
 
 To access the results of a batch rendering operation click the folder icon ![batch results](https://i.imgur.com/OnDBjAs.png) on a project's tile to open the results dialog:
@@ -50,3 +44,14 @@ To access the results of a batch rendering operation click the folder icon ![bat
 3. The seed of the rendered files, which is equal to its file name. You can copy this value to render the same variation again.
 4. The number of errors encountered when rendering the file. Errors do not necessarily mean the model is wrong as some might be expected.  
 
+## Triangulation
+
+By default, threedee produces ngons as its output, most likely quads. This selector will allow for different triangulations. The options are:
+
+* **no**: leave the results intact as ngons.
+* **all**: triangulate all faces.
+* **concave**: triangulate only concave faces.
+
+## Texture Mapping
+
+Texture Mapping is a process where threedee is still underdeveloped, offering only a home-brewed mapping method called "unfold". To map specific materials and for general info see: [Texture Mapping](Texture-Mapping). In this case, any material without mapping will use the values provided. The orientation value is described in the texture mapping section.
