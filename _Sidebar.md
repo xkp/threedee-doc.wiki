@@ -7,6 +7,7 @@
 * [Editor](Editor)
     * [Asset Panel](Asset-Panel)
     * [Function Editor](Function-Editor)
+    * [Render Editor](Render-Editor)
 * [Modeling](Modeling)
     * [Tutorial](Modeling#tutorial)
     * [Instructions](Instructions)
