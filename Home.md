@@ -11,4 +11,4 @@ threedee.io consists of two main screens:
 ***
  
 
-![screenshot](https://i.imgur.com/KrcrlI1.png)   
+![screenshot](https://i.imgur.com/chD7Plf.png)   
