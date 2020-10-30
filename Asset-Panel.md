@@ -3,16 +3,16 @@
 ![reference](https://i.imgur.com/C2demo9.png)   
 
 1. Project name, clicking it will open the [options dialog](#Options-Dialog).
-2. Variable accessor, opens the [variable dialog](#variable-dialog)
-3. The [Variation](#variations) tab
-4. The [Label](#labels) tab
-5. The asset's name
-6. The asset's actions
-7. Add and asset
-8. Link to the [configuration dialog](#configuration-dialog)
-9. The [Profile](#profiles) tab
-10. The [Function](#functions) tab
-11. The [Material](#materials) tab
+2. Variable accessor, opens the variable dialog.
+3. The [Variation](#variations) tab.
+4. The [Label](#labels) tab.
+5. The asset's name.
+6. The asset's actions.
+7. Add and asset.
+8. Link to the [configuration dialog](#configuration-dialog).
+9. The [Profile](#profiles) tab.
+10. The [Function](#functions) tab.
+11. The [Material](#materials) tab.
 
 # Introduction
 
@@ -101,3 +101,13 @@ All tabs present a list of assets each with a list of actions (3). Such actions 
 ***
 
 ![reference](https://i.imgur.com/Sji7ClN.png)   
+
+## Options Dialog
+
+Basic rendering configuration:
+
+![options dialog](https://i.imgur.com/WxyxqHR.png)   
+
+1. Whether or not use multiple threads to perform calculations. Speeds up rendering considerably.
+2- Selects the level of detail to render in.
+3- Shows and edits the seed for the current render. 
