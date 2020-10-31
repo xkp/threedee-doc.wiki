@@ -20,12 +20,12 @@ The simple material system uniquely enables you to work with your favorite mater
 
 Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Material" on the context menu that pops. The material dialog will appear:
 
-![material dialog](https://i.imgur.com/bOSizwe.png)
+![material dialog](https://i.imgur.com/j2WjFyr.png)
 
 1. The material's name
-2. The material's kind, to be deprecated
-3. The material's color, it will be used for rendering in-app and in combination with the material's template, when applies.
-4. A template material on a specific rendering backend (such as Blender, Unity, etc) representing this material.
+2. The material's color, it will be used for rendering in-app and in combination with the material's template, when applies.
+3. A template material on a specific rendering backend (such as Blender, Unity, etc) representing this material.
+4. Material properties, these are in flux and are likely to change.
 
 ## Creating Styles
 

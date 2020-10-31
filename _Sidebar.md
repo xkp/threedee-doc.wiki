@@ -7,6 +7,7 @@
 * [Editor](Editor)
     * [Asset Panel](Asset-Panel)
     * [Function Editor](Function-Editor)
+    * [Render Editor](Render-Editor)
 * [Modeling](Modeling)
     * [Tutorial](Modeling#tutorial)
     * [Instructions](Instructions)
@@ -20,4 +21,5 @@
         * [Level of Detail](Lod)
         * [If](If)
         * [Loop](Loop)
+    * [Texture Mapping](Texture-Mapping)    
     * [Examples](Examples)

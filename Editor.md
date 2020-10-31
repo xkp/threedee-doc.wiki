@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/jHi3qKB.png)   
+![reference](https://i.imgur.com/sJVy1kO.png)   
 
 1. Click the logo button to bring up the last render, no processing is performed.
 2. Click the logo text to go back to the management page.
@@ -20,7 +20,7 @@ Because of the open-ended definition of a function, you can also use a project t
 
 For example, if you have created a model for a specific type of window you have in mind then that is not enough to be a project by itself. That said, it's very likely you would also want to use that again for a different project. You can create this window as a function and share it between many models (and team mates!) to avoid duplicating the effort of creating a window. In addition, if the window itself changes you can come back integrate the new function in to your models.
 
-The editor is organized in the traditional 3 pane layout. All assets are managed by an [asset tree](asset-panel) located to the left ([6](#reference)), a [main editor](#main-editor) in the middle ([5](#reference)) and a context dependent editor pane to the right ([7](#reference)). A toolbar on top ([4](#reference)) offers context aware actions for the current selection.
+The editor is organized in the traditional 3 pane layout. All assets are managed by an [asset tree](asset-panel) located to the left ([6](#reference)), a main editor in the middle ([5](#reference)) and a context dependent editor pane to the right ([7](#reference)). A toolbar on top ([4](#reference)) offers context aware actions for the current selection.
 
 The editor also provides a workflow and remembers how you get to each page, returning from where you came. For instance, a user might need to edit an asset whose editor will appear in the main area. This new editor is stacked on top of the existing one and, once closed, will return the user to the previous task.
 
@@ -28,3 +28,4 @@ See the following topics for more detailed explanations:
 * [Modeling](Modeling)
 * [Function Editor](Function-Editor)
 * [Asset Panel](Asset-Panel)
+* [Render Editor](Render-Editor)

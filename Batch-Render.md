@@ -16,7 +16,7 @@ Batch rendering is the process by which variations of a threedee model are produ
 
 Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a project's tile in order to render multiple variations. Doing so opens the batch render dialog:
 
-![batch render](https://i.imgur.com/XpY6CLr.png)
+![batch render](https://i.imgur.com/URugsJj.png)
 
 1. Variation selector: A project may contain several variations, the user may choose which of those to batch render.
 2. Amount: how many different fbx files are to be generated.
@@ -24,16 +24,34 @@ Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a pro
 4. Variation list: All variations selected by the user will appear in the list, different number of fbx files can be rendered for any variation.
 5. Style selector: The material styles to be used in the rendering process, if multiple styles are specified a random one will be selected for any particular fbx file.
 6. Level of detail selector: threedee models might contain information on how to render on multiple quality levels. 
-7. Thread count selector: how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
+7. Thread count selector: See [Performance](#Performance)
+8. Triangulation selector: See [Triangulation](#Triangulation)
+9. Per job multithread: See [Performance](#Performance)
+10. Default mapping selector: See [Texture Mapping](#Texture-Mapping)
+11. Default mapping orientation: See [Texture Mapping](#Texture-Mapping)
+12. Save as default button: Saves the current configuration for future use.
+
+how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
 
 ## Batch Results
 
 To access the results of a batch rendering operation click the folder icon ![batch results](https://i.imgur.com/OnDBjAs.png) on a project's tile to open the results dialog:
 
-![batch result dialog](https://i.imgur.com/UfDTT3S.png)
+![batch result dialog](https://i.imgur.com/N6Qav8E.png)
 
-1. The folder in the file system where the fbx files are generated.
-2. The name of the variation rendered, "-" means the original model.
-3. The seed of the rendered files, which is equal to its file name. You can copy this value to render the same variation again.
-4. The number of errors encountered when rendering the file. Errors do not necessarily mean the model is wrong as some might be expected.  
+1. Open folder in the file system where the fbx files are generated.
+2. Copy folder path to clipboard.
+3. Show folder path.
+4. Result toolbar: shows error and allow to copy seed information to the clipboard.
 
+## Triangulation
+
+By default, threedee produces ngons as its output, most likely quads. This selector will allow for different triangulations. The options are:
+
+* **no**: leave the results intact as ngons.
+* **all**: triangulate all faces.
+* **concave**: triangulate only concave faces.
+
+## Texture Mapping
+
+Texture Mapping is a process where threedee is still underdeveloped, offering only a home-brewed mapping method called "unfold". To map specific materials and for general info see: [Texture Mapping](Texture-Mapping). In this case, any material without mapping will use the values provided. The orientation value is described in the texture mapping section.

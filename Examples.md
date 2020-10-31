@@ -9,6 +9,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Extrude by Profile](#extrude-by-profile)
 * [Extrude by Label](#extrude-by-label)
 * [Basic Inset](#basic-inset)
+* [Basic Choose](#basic-choose)
 * [Random Rename](#random-rename)
 * [Basic If](#basic-if)
 
@@ -135,6 +136,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td><img src="https://i.imgur.com/BaogLgf.png"/></td>
     <td>
         An inset operation over an irregular geometry. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Basic Choose
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/IatlZep.png"/></td>
+    <td>
+        A simple choice between up and down. 
     </td>
   </tr>
   <tr>
