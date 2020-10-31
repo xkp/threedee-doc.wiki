@@ -188,7 +188,7 @@ In this page you will find an incomplete and ever growing list of examples to he
   <tr>
     <td><img src="https://i.imgur.com/ULY8QbG.png"/></td>
     <td>
-        Multiple random choices on a grid
+        Multiple up or down random choices on a grid.
     </td>
   </tr>
   <tr>
