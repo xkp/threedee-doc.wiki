@@ -14,6 +14,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Random Choose](#random-choose)
 * [Random Rename](#random-rename)
 * [Merge Faces](#merge-faces)
+* [Merge Edges](#merge-edges)
 * [Basic If](#basic-if)
 
 ## Tutorial
@@ -230,6 +231,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Merge-Face.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Merge-Face.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Merge Edges
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/OjnxQmC.png"/></td>
+    <td>
+        Merging separate cuts with opposite labels. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Merge-Edge.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Merge-Edge.3de
         </a> 
     </td>
   </tr>
