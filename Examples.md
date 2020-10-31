@@ -150,9 +150,9 @@ In this page you will find an incomplete and ever growing list of examples to he
 ## Basic Choose
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/BaogLgf.png"/></td>
+    <td><img src="https://i.imgur.com/IatlZep.png"/></td>
     <td>
-        An inset operation over an irregular geometry. 
+        A simple choice between up and down. 
     </td>
   </tr>
   <tr>
