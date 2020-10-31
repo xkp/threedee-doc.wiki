@@ -8,6 +8,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Select By Condition](#select-by-condition)
 * [Extrude by Profile](#extrude-by-profile)
 * [Extrude by Label](#extrude-by-label)
+* [Extrude Multiple](#extrude-multiple)
 * [Basic Inset](#basic-inset)
 * [Basic Choose](#basic-choose)
 * [Random Rename](#random-rename)
@@ -125,6 +126,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Label.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Extrude-By-Label.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Extrude Multiple
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/bbdgkP0.png"/></td>
+    <td>
+        An extrude operation merging separate faces.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Extrude-Multiple.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Extrude-Multiple.3de
         </a> 
     </td>
   </tr>
