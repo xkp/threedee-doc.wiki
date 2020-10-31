@@ -157,8 +157,8 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
   <tr>
     <td colspan="2">
-        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de">
-           https://github.com/xkp/threedee-doc/wiki/files/Basic-Inset.3de
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Choose.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Choose.3de
         </a> 
     </td>
   </tr>
