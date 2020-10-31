@@ -17,6 +17,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Merge Edges](#merge-edges)
 * [Merge Advanced](#merge-advanced)
 * [Basic If](#basic-if)
+* [Basic Loop](#basic-loop)
 
 ## Tutorial
 <table>
@@ -283,6 +284,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Basic Loop
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/WFUcU6B.png"/></td>
+    <td>
+        A random quad subdivision up to 5 levels. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de
         </a> 
     </td>
   </tr>
