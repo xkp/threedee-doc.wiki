@@ -13,6 +13,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Basic Choose](#basic-choose)
 * [Random Choose](#random-choose)
 * [Random Rename](#random-rename)
+* [Merge Faces](#merge-faces)
 * [Basic If](#basic-if)
 
 ## Tutorial
@@ -212,6 +213,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Random-Rename.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Random-Rename.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Merge Faces
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/sSlcRra.png"/></td>
+    <td>
+        Merging faces divided by a cut. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Merge-Face.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Merge-Face.3de
         </a> 
     </td>
   </tr>
