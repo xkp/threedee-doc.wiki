@@ -294,7 +294,7 @@ In this page you will find an incomplete and ever growing list of examples to he
   <tr>
     <td><img src="https://i.imgur.com/WFUcU6B.png"/></td>
     <td>
-        A random quad subdivision up to 5 levels. 
+        A recursive random quad subdivision up to 5 levels. 
     </td>
   </tr>
   <tr>
