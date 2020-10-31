@@ -11,6 +11,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Extrude Multiple](#extrude-multiple)
 * [Basic Inset](#basic-inset)
 * [Basic Choose](#basic-choose)
+* [Random Choose](#random-choose)
 * [Random Rename](#random-rename)
 * [Basic If](#basic-if)
 
@@ -177,6 +178,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Choose.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Basic-Choose.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Random Choose
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/ULY8QbG.png"/></td>
+    <td>
+        Multiple random choices on a grid
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Random-Choose.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Random-Choose.3de
         </a> 
     </td>
   </tr>
