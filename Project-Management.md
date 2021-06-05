@@ -29,3 +29,6 @@ Projects are imported as a .3de file. To import click on the corresponding actio
 
 Click on the central area of any project project tile. 
 
+## Exporting Projects
+
+Click the export menu [(8)](#reference) accessible through the project's action menu [(5)](#reference).
