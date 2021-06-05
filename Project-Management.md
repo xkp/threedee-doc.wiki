@@ -1,6 +1,6 @@
 ## Reference
 
-![file import dialog](https://i.imgur.com/cozueLC.png)
+![Reference](https://i.imgur.com/FY0SK2M.png)
 
 1. The project's name.
 2. The project's available actions via menu.
