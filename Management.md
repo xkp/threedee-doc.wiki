@@ -1,6 +1,6 @@
 ## Reference
 
-![management highlights](https://i.imgur.com/mctxP9g.png)
+![management highlights](https://i.imgur.com/yZ4mJTG.png)
 
 1. The current mode of the editor, it determines the type of asset being managed. 
 2. A collection of tiles representing a particular asset. It will look different for each type of asset.
