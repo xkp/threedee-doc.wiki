@@ -1,6 +1,6 @@
 ## Reference
 
-![Reference](https://i.imgur.com/YS2Fhy8.png)
+![reference](https://i.imgur.com/YS2Fhy8.png)
 
 1. Create new project.
 2. Import project.
