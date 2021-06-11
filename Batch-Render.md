@@ -31,7 +31,11 @@ Click on the play icon [(1)](#reference) on a project's tile in order to render 
 11. Default mapping orientation: See [Texture Mapping](#Texture-Mapping)
 12. Save as default button: Saves the current configuration for future use.
 
-The Batch Render Dialog is split in three main areas: Job [(1)](#batch-rendering), Geometry [(2)](#batch-rendering) and [(3)](#batch-rendering) Performance. 
+The Batch Render Dialog is split in three main areas: Job [(1)](#batch-rendering), Geometry [(2)](#batch-rendering) and [(3)](#batch-rendering) Performance. The job tab deals with the project-specific details while geometry and performance are mostly static configuration. 
+
+To batch render a threedee model the user will first decide which variations of the model to use [(4)](#batch-rendering). For each of these variations a number of distinct models can be specified [(6)](#batch-rendering) or a number of space separated seeds [(7)](#batch-rendering). A seed is a serial number identifying a particular output. The user may also select which visual styles [(5)](#batch-rendering) to use in the rendering, these will determine the materials assigned.
+
+Threedee can render in many different levels of detail and the user may decide which ones to obtain by using [(8)](#batch-rendering) and select the destination system with [(9)](#batch-rendering). In case 
 
 how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
 
