@@ -39,7 +39,7 @@ Threedee can render in many different levels of detail and the user may decide w
 
 ### Geometry
 
-![batch rendering performance](https://i.imgur.com/wiaVoUU.png)
+![batch rendering geometry](https://i.imgur.com/wiaVoUU.png)
 1.Triangulation selector
 2.Texture Mapping Method selector
 3.Texture Mapping Orientation selector 
@@ -48,8 +48,9 @@ The output geometry can be configured in terms of its triangulation (see [Triang
 
 ### Performance 
 
+![batch rendering performance](https://i.imgur.com/AqlDyRu.png)
 
-how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
+Rendering performance can be controlled by how many physical threads are to be used [(1)](#performance), the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade. You may also use multithreading on a per-seed basis by selecting yes on [(2)](#performance).
 
 ## Batch Results
 
