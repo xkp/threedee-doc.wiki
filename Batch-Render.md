@@ -44,7 +44,7 @@ Threedee can render in many different levels of detail and the user may decide w
 2.Texture Mapping Method selector
 3.Texture Mapping Orientation selector 
 
-The output geometry can be configured in terms of its triangulation (see [(Triangulation)](#Triangulation)), its default texture mapping method 
+The output geometry can be configured in terms of its triangulation (see [Triangulation](#Triangulation)), its default texture mapping method and orientation (see [Texture Mapping](#Texture-Mapping)).
 
 ### Performance 
 
