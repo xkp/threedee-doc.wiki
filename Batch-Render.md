@@ -16,7 +16,7 @@ Batch rendering is the process by which variations of a threedee model are produ
 
 Click on the play icon [(1)](#reference) on a project's tile in order to render multiple variations. Doing so opens the batch render dialog:
 
-![batch render](https://i.imgur.com/URugsJj.png)
+![batch render](https://i.imgur.com/RCs4XDM.png)
 
 1. Variation selector: A project may contain several variations, the user may choose which of those to batch render.
 2. Amount: how many different fbx files are to be generated.
