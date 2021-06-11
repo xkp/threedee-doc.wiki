@@ -31,6 +31,8 @@ Click on the play icon [(1)](#reference) on a project's tile in order to render 
 11. Default mapping orientation: See [Texture Mapping](#Texture-Mapping)
 12. Save as default button: Saves the current configuration for future use.
 
+The Batch Render Dialog is split in three main areas: Job [(1)](#batch render)
+
 how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
 
 ## Batch Results
