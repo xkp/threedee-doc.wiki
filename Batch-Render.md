@@ -1,6 +1,6 @@
 ## Reference
 
-![project management reference](https://i.imgur.com/EVmIKZ3.png)
+![reference](https://i.imgur.com/EVmIKZ3.png)
 
 1. The batch render button as described in [Batch Rendering](#batch-rendering)
 2. The batch results button as described in [Batch Results](#batch-results)
@@ -14,7 +14,7 @@ Batch rendering is the process by which variations of a threedee model are produ
 
 ## Batch Rendering
 
-Click on the play icon ![batch render](https://i.imgur.com/xTI8CKw.png) on a project's tile in order to render multiple variations. Doing so opens the batch render dialog:
+Click on the play icon [(1)](#reference) on a project's tile in order to render multiple variations. Doing so opens the batch render dialog:
 
 ![batch render](https://i.imgur.com/URugsJj.png)
 
