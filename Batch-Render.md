@@ -16,7 +16,7 @@ Batch rendering is the process by which variations of a threedee model are produ
 
 Click on the play icon [(1)](#reference) on a project's tile in order to render multiple variations. Doing so opens the batch render dialog:
 
-![batch render](https://i.imgur.com/RCs4XDM.png)
+![batch_render](https://i.imgur.com/RCs4XDM.png)
 
 1. Variation selector: A project may contain several variations, the user may choose which of those to batch render.
 2. Amount: how many different fbx files are to be generated.
@@ -31,7 +31,7 @@ Click on the play icon [(1)](#reference) on a project's tile in order to render 
 11. Default mapping orientation: See [Texture Mapping](#Texture-Mapping)
 12. Save as default button: Saves the current configuration for future use.
 
-The Batch Render Dialog is split in three main areas: Job [(1)](#batch render)
+The Batch Render Dialog is split in three main areas: Job [(1)](#batch_render)
 
 how many physical threads are to be used when rendering, the more the quicker the rendering will get done. You must me cautious not setting this number too high or the computer's performance may downgrade.
 
