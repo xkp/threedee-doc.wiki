@@ -1,14 +1,15 @@
 ## Reference
 
-![function management screenshot](https://i.imgur.com/2iEb4gq.png)
+![function management screenshot](https://i.imgur.com/ehUZng9.png)
 
 1. The material or style's name.
 2. The material or style's available actions via menu.
 3. The style icon, clicking this area will open the [style](#creating-styles) dialog.
 4. The material's colored icon, clicking this area will open the [material](#creating-materials) dialog.
-5. Click to export the material or style as a .3dm file.
-6. Click to clone the material or style, a dialog asking for a new name will appear.
-7. Click to delete the material or style.
+5. Click to create a new material.
+6. Click to create a new style.
+
+## Introduction
 
 Materials provide you with a way to color your geometries. You can use our simple material system and let us generate, for you, an infinite variety of possible materials. This whole process is encompassed in a style which is inspired by styles found in CSS (cascading style sheets). 
 
