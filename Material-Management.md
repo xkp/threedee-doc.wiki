@@ -37,10 +37,11 @@ Create a material by clicking on the corresponding link on the left menu [(6)](#
 
 1. The style's name
 2. Type a name and click the plus sign or hit enter to add a class.
-3. The name for classes already added.
-4. The list of materials for any given class. Clicking the row will present a list of existing materials.
-5. A multiple selection list to choose materials to add or remove from a class.
-6. Click to remove a class from the style.
+3. The tile for the style's classes. Click to edit.
+
+Editing classes can be done by clicking a class tile [(3)](#Creating-Styles), it will open the class dialog where the user will be able to choose which materials to use on the particular class from a list of all available.
+
+![class dialog](https://i.imgur.com/CkxsAK4.png)
 
 ## Importing Materials and Styles
 
