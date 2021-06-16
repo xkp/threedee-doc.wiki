@@ -1,11 +1,16 @@
 ## Reference
 
-![reference](https://i.imgur.com/LL5awM9.png)   
+![reference](https://i.imgur.com/uaBsKU0.png)   
 
 1. add choice control
 2. choice list and its actions
-3. method selector
 
 ## Introduction
 
-The choice instruction will randomly distribute its input among a list of choices. There are two modes: the default where the same random choice is applied to each input face and one where each input is redirected to a random choice. In the second case, potentially every choice may "fire" while in the default behavior just one choice does. 
+The choice instruction will randomly distribute its input among a list of choices. Each input face will be redirected to one or several inputs depending on the advanced choice "randomize multiple" as depicted here:
+
+![advanced](https://i.imgur.com/JNzDFxs.png)   
+
+The options are either "one seed for all" where every input will be redirected to the same choice or "one seed for each" where each input will be redirected randomly to one of the choices. For instance, you would want all windows on a tall building to be the same each time you generate a variation. However if you were to generate multiple variations of the same building in one scene you would want them all to be different.
+
+Please note that this option does not only apply to choices but basically to any instruction that randomizes its results.
