@@ -33,7 +33,7 @@ Create a material by clicking the corresponding link on the left menu [(5)](#ref
 
 Create a material by clicking on the corresponding link on the left menu [(6)](#reference). The style dialog will appear:
 
-![style dialog](https://i.imgur.com/B0J2E4R.png)
+![style dialog](https://i.imgur.com/X8U6VhK.png)
 
 1. The style's name
 2. Type a name and click the plus sign or hit enter to add a class.
