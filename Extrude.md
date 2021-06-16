@@ -1,10 +1,11 @@
 ## Reference
 
-![reference](https://i.imgur.com/UAGKXS8.png)   
+![reference](https://i.imgur.com/4xp5DG0.png)   
 
 1. model selector
 2. merge faces selector
-3. label assignment
+3. closed volume selector
+4. label assignment
 
 ## Introduction
 
@@ -28,5 +29,10 @@ All profiles will be vertical, topping up at the specified amount. The height of
 
 ## Merging adjacent faces
 
-Oftentimes its undesirable to extrude 2 segments that are opposite, this might create internal coplanar faces. For such scenarios, a merge option ([2](#reference)) is provided. By selecting "yes" to the merge operation only the perimeter of a group of faces will be extruded. 
+When extruding multiple input faces, the merge option [(2)](#reference) controls whether the input faces will be extruded together or separately. Use merge = true only when you are expecting disjointed faces to collide with each other and thus creating a "merged" volume. Also, oftentimes its undesirable to extrude 2 segments that are opposite, this might create internal coplanar faces. For such scenarios, a merge option ([2](#reference)) is provided. By selecting "yes" to the merge operation only the perimeter of a group of faces will be extruded. 
 
+This functionality is akin to the Merge instruction when merging faces. 
+
+## Closed volumes
+
+By default the faces that were just extruded are removed from the active mesh and this is the desired behavior for the large majority of cases. However, by using invisible faces it is possible to have a "floating" extrude. In such cases the closed volume option [(3)](#reference) can be set to yes in order to add a closing face to the volume.
