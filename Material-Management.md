@@ -27,11 +27,11 @@ Create a material by clicking the corresponding link on the left menu [(5)](#ref
 2. The material's color, it will be used for rendering in-app and in combination with the material's template, when applies.
 3. A template material on a specific rendering backend (such as Blender, Unity, etc) representing this material.
 4. Material properties, these are in flux and are likely to change.
-5. 
+5. Material's image selector.
 
 ## Creating Styles
 
-Create a material by clicking on the plus icon ![create material icon](https://i.imgur.com/gxr7Pho.png), selecting "Style" on the context menu that pops. The style dialog will appear:
+Create a material by clicking on the corresponding link on the left menu [(6)](#reference). The style dialog will appear:
 
 ![style dialog](https://i.imgur.com/B0J2E4R.png)
 
