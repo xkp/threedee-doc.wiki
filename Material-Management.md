@@ -45,9 +45,5 @@ Editing classes can be done by clicking a class tile [(3)](#Creating-Styles), it
 
 ## Importing Materials and Styles
 
-Material are imported as a .3dm file. To import click on the chevron icon ![import project icon](https://i.imgur.com/U5BZp00.png) to open the file import dialog pictured below. Select your file and click OK.
-
-## Editing Materials and Styles
-
-Click on the central area of any style or material tile such as the one shown as (3) in the [Reference](#reference) section. The [material](#creating-materials) and [style](#creating-styles) dialogs will appear on editing mode.
+Material are imported as a .3dm file. To import click on the corresponding action on the left menu. Select your file(s) and click OK.
 
