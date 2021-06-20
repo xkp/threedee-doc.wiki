@@ -1,13 +1,17 @@
 ## Reference
 
-![reference](https://i.imgur.com/Lo0bk2s.png)   
+![reference](https://i.imgur.com/iVc5OzA.png)   
 
-1. rename method
-2. rename all faces 
-3. rename all edges
-4. rename specific labels
+1. upload button
+2. pivot selector
+3. input face selector
+4. target position
+5. target orientation
+6. randomize multiple selector
 
 ## Introduction
+
+
 
 A rename instruction will return the same geometry in its input with new labels. The label selector in ([2](#reference)) will cause all faces to have the selected label. The label selector in ([3](#reference)) will do the same but for edges. 
 
