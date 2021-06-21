@@ -11,13 +11,14 @@
 
 ## Introduction
 
+An instance instruction will position a pre-fabricated asset unto one or several input faces. The asset will be loaded from an .obj file by using the upload button [(1)](#reference). Note that you might want to include a .mtl file detailing the asset's material information. For more info on this see [Instance Materials](#Instance-Materials).
+
+Once the asset has been uploaded, the Instance instruction will position the asset's pivot [(2)](#reference) onto the target's face location [(4)](#reference). At the moment, the pivot is assumed to be at the origin (axis aligned) of the asset mesh and the location will be either the face's centroid or the center of it's bounding box. The asset will also be rotated to match an edge on the face [(6)](#reference) if specified. 
+
+Lastly, the user may choose to keep or remove the target face by using [(3)](#reference).
+
+## Transformation
 
 
-A rename instruction will return the same geometry in its input with new labels. The label selector in ([2](#reference)) will cause all faces to have the selected label. The label selector in ([3](#reference)) will do the same but for edges. 
-
-There are two rename methods: manual and by condition. By default the manual method is used where the user will specify pairs of labels to be replaced
-([4](#reference)). For finer control, the user may choose specific traits for segments to be replaced. For instance, you may replace only edges with a particular size or adjacency.
-
-## Randomizing 
 
 It is possible to assign one of multiples labels to a single source. To achieve this simply specify the same source multiple times with different targets. By doing so for every input face or label tagged with a the source label, a random target label will be chosen. An example of this can be found [here](examples#random-rename).
