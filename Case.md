@@ -2,12 +2,14 @@
 
 ![reference](https://i.imgur.com/05d8mEA.png)   
 
-1. add cases
+1. new case selector
 2. case list
 
 ## Introduction
 
 The case instruction classifies its input faces according to user-defined criteria. Cases are defined by expressions and are evaluated in order, these expression can use project's variables and bindings. Each case has a corresponding output that will reflect all input faces that match the case's expression.
+
+New cases are added using [(1)](#reference) and can be deleted from the list [(2)](#reference). An example can be found [here](Examples#Basic-Case).
 
 #### Bindings
 
@@ -15,22 +17,12 @@ A binding is a local variable created per input, the value of that variable refl
 
 ![bindings](https://i.imgur.com/uTafVof.png) 
 
-  
+The available bindings are:   
 
-#### Extrude by Profile
-
-All segments will be extruded by the specified profile. A minimal example [here](examples#extrude-by-profile).
-
-#### Extrude by Amount
-
-All profiles will be vertical, topping up at the specified amount. The height of the extrusion can be controlled by range or by variable. This is the simplest form of the instruction.
-
-## Merging adjacent faces
-
-When extruding multiple input faces, the merge option [(2)](#reference) controls whether the input faces will be extruded together or separately. Use merge = true only when you are expecting disjointed faces to collide with each other and thus creating a "merged" volume. Also, oftentimes its undesirable to extrude 2 segments that are opposite, this might create internal coplanar faces. For such scenarios, a merge option ([2](#reference)) is provided. By selecting "yes" to the merge operation only the perimeter of a group of faces will be extruded. 
-
-This functionality is akin to the Merge instruction when merging faces. 
-
-## Closed volumes
-
-By default the faces that were just extruded are removed from the active mesh and this is the desired behavior for the large majority of cases. However, by using invisible faces it is possible to have a "floating" extrude. In such cases the closed volume option [(3)](#reference) can be set to yes in order to add a closing face to the volume.
+* To Length: Bind a variable name to the length of an edge.
+* To Area: Bind a variable name to the area of a face.
+* To Segment Distance: Bind a variable name to the distance between two edges.
+* To Angle Between Edges: Bind a variable name to the angle between two edges.
+* Is Edge Opposite: Set a variable to "true" based on edge opposition.
+* Is Adjacent To: Set a variable to "true" based on edge adjacency.
+* To Label Count: Bind a variable name to amount of edges matching a condition.
