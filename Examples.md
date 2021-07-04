@@ -16,6 +16,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Merge Faces](#merge-faces)
 * [Merge Edges](#merge-edges)
 * [Merge Advanced](#merge-advanced)
+* [Basic Instance](#basic-instance)
 * [Basic If](#basic-if)
 * [Basic Loop](#basic-loop)
 
