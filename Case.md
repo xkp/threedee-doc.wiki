@@ -7,11 +7,15 @@
 
 ## Introduction
 
-The case instruction classifies its input faces according to user-defined criteria. Cases are defined by expressions and are evaluated in order, these expression can use project's variables and bindings.  
+The case instruction classifies its input faces according to user-defined criteria. Cases are defined by expressions and are evaluated in order, these expression can use project's variables and bindings. Each case has a corresponding output that will reflect all input faces that match the case's expression.
 
-#### Extrude by Label
+#### Bindings
 
-Each segment will be extruded by the profile specified by its label. Note that for each profile a label is created of the same name. A minimal example [here](examples#extrude-by-label). This is the most common operation and therefore the default.
+A binding is a local variable created per input, the value of that variable reflects an aspect of the input face that is chosen by the user. Bindings have a dedicated tab on the case instruction that looks like this:
+
+![bindings](https://i.imgur.com/uTafVof.png) 
+
+  
 
 #### Extrude by Profile
 
