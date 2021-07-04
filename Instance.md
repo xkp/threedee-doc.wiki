@@ -23,6 +23,6 @@ Once the instance is positioned on top of the target face, additional transforma
 
 ![transform](https://i.imgur.com/wXbPAVu.png)   
 
-##Instance Materials
+## Instance Materials
 
 Materials can be uploaded along with the .obj file. These materials will be passed verbatim into the output unless they match style classes. When a class is specified as material name, the regular mapping process will occur and the output will contain the style's materials.
