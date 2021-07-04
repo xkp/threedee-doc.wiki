@@ -284,7 +284,7 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
   <tr>
     <td colspan="2">
-        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/suzanne.3de">
            https://github.com/xkp/threedee-doc/wiki/files/suzanne.3de
         </a> 
     </td>
@@ -313,13 +313,13 @@ In this page you will find an incomplete and ever growing list of examples to he
   <tr>
     <td><img src="https://i.imgur.com/Rruf5nr.png"/></td>
     <td>
-        Control height based on width. 
+        Controlling height based on width. 
     </td>
   </tr>
   <tr>
     <td colspan="2">
-        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de">
-           https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Case.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Case.3de
         </a> 
     </td>
   </tr>
