@@ -15,7 +15,7 @@ An instance instruction will position a pre-fabricated asset unto one or several
 
 Once the asset has been uploaded, the Instance instruction will position the asset's pivot [(2)](#reference) onto the target's face location [(4)](#reference). At the moment, the pivot is assumed to be at the origin (axis aligned) of the asset mesh and the location will be either the face's centroid or the center of it's bounding box. The asset will also be rotated to match an edge on the face [(6)](#reference) if specified. 
 
-Lastly, the user may choose to keep or remove the target face by using [(3)](#reference).
+Lastly, the user may choose to keep or remove the target face by using [(3)](#reference). A minimal example can be found [here](examples#basic-instance).
 
 ## Transformation
 
