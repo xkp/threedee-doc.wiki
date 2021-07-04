@@ -276,7 +276,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 ## Basic Instance
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/qXVTZZ5.png"/></td>
+    <td><img src="https://i.imgur.com/qprQvSk.png"/></td>
     <td>
         Instancing Suzanne, the blender monkey. 
     </td>
