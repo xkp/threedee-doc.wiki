@@ -18,6 +18,7 @@ In this page you will find an incomplete and ever growing list of examples to he
 * [Merge Advanced](#merge-advanced)
 * [Basic Instance](#basic-instance)
 * [Basic If](#basic-if)
+* [Basic Case](#basic-case)
 * [Basic Loop](#basic-loop)
 
 ## Tutorial
@@ -302,6 +303,23 @@ In this page you will find an incomplete and ever growing list of examples to he
     <td colspan="2">
         <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de">
            https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
+## Basic Case
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/Rruf5nr.png"/></td>
+    <td>
+        Control height based on width. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-Loop.3de
         </a> 
     </td>
   </tr>
