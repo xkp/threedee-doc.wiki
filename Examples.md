@@ -272,6 +272,23 @@ In this page you will find an incomplete and ever growing list of examples to he
   </tr>
 </table>
 
+## Basic Instance
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/eNrogqK.png"/></td>
+    <td>
+        Instancing Suzanne, the blender monkey. 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+        <a href="https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de">
+           https://github.com/xkp/threedee-doc/wiki/files/Basic-If.3de
+        </a> 
+    </td>
+  </tr>
+</table>
+
 ## Basic If
 <table>
   <tr>
