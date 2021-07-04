@@ -19,6 +19,10 @@ Lastly, the user may choose to keep or remove the target face by using [(3)](#re
 
 ## Transformation
 
+Once the instance is positioned on top of the target face, additional transformations are possible. The position, rotation and scale are configurable using the Transform tab pictured below. 
 
+![transform](https://i.imgur.com/wXbPAVu.png)   
 
-It is possible to assign one of multiples labels to a single source. To achieve this simply specify the same source multiple times with different targets. By doing so for every input face or label tagged with a the source label, a random target label will be chosen. An example of this can be found [here](examples#random-rename).
+##Instance Materials
+
+Materials can be uploaded along with the .obj file. These materials will be passed verbatim into the output unless they match style classes. When a class is specified as material name, the regular mapping process will occur and the output will contain the style's materials.
