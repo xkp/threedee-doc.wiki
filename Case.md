@@ -7,11 +7,7 @@
 
 ## Introduction
 
-The case instruction classifies . 
-
-It is important to notice that currently profiles must be y-monotonic, i.e. each segment distance to the origin must be larger or equal than the previous segment. This applies to negative profiles as well, which are perfectly legal as long as they don't contain overhangs.
-
-Extrude has three modes ([1](#reference)) that determine how to select the profiles for each segment:
+The case instruction classifies its input faces according to user-defined criteria. Cases are defined by expressions and are evaluated in order, these expression can use project's variables and bindings.  
 
 #### Extrude by Label
 
