@@ -1,17 +1,13 @@
 ## Reference
 
-![reference](https://i.imgur.com/YS2Fhy8.png)
+![reference](https://i.imgur.com/Y64EXPE.png)
 
-1. Create new project.
-2. Import project.
+1. Project, click to edit.
+2. Options, displays the menu shown in (5).
 3. Look at samples.
-4. The project's name.
-5. The project's available actions via menu.
-6. The Batch Render button, see [Batch Render](Batch-Render).
-7. The Batch Result button, see [Batch Render Results](batch-render#results).
-8. Export action, will open a dialog asking for the destination file to be saved as a copy of the selected project.
-9. Clone action, will open a dialog asking for the new project's name that will be a copy of the selected project.
-10. Remove action, will delete the project after confirmation.
+4. Batch Render this model.
+5. Results of Batch Render.
+6. Project operations.
 
 # Introduction
 
@@ -19,11 +15,11 @@ Projects are the collections of files that make up your 3D models. When in proje
 
 ## Creating Projects
 
-Create a project by clicking on the corresponding action [(1)](#reference) and entering a name for it in the subsequent dialog. The new project will be immediately opened for edition.
+Create a project by clicking on the corresponding action in [(6)](#reference) and entering a name for it in the subsequent dialog. The new project will be immediately opened for edition.
 
 ## Importing Projects
 
-Projects are imported as a .3de file. To import click on the corresponding action [(2)](#reference). Select your file and click OK.
+Projects are imported as a .3de file. To import click on the corresponding action in [(6)](#reference). Select your file and click OK.
 
 ## Editing Projects
 
@@ -31,4 +27,16 @@ Click on the central area of any project project tile.
 
 ## Exporting Projects
 
-Click the export menu [(8)](#reference) accessible through the project's action menu [(5)](#reference).
+Click the export menu item on [(5)](#reference).
+
+## Other actions
+
+On the full version, a licensing menu will allow common licensing operations like entering the licensing key and deactivating. For each project clicking in [(2)](#reference) will open the menu depicted in [(5)](#reference) with the following options:
+
+* **Export:** Saves the project in .3de format.
+* **Clone**: Creates a clone of the selected project.
+* **Delete**: Deletes the selected project, the operation is not reversible.
+* **Convert to Template**: Creates a template from this project. Templates can provide a starting point for different types of projects.
+
+
+ 
