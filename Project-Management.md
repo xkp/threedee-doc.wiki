@@ -23,7 +23,11 @@ Projects are imported as a .3de file. To import click on the corresponding actio
 
 ## Editing Projects
 
-Click on the central area of any project project tile. 
+Click on the central area [(1)](#reference) of any project project tile. 
+
+## Generating 3D Models
+
+To generate 3d models in your preferred format click on a project batch button [(3)](#reference) and the system will generate as many variations of a model as you need. You can click the scroll bar that appears to see finer progress and when done, the batch result button [(4)](#reference) will take you to your models.
 
 ## Exporting Projects
 
