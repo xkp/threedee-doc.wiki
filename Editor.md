@@ -23,7 +23,7 @@ The editor keeps a stack of editors in top of the function editor with all the a
 See the following topics for more detailed explanations:
 
 * [Main Menu](Main-Menu)
-* [Sidebar](Asset-Panel)
+* [Sidebar](Sidebar)
 * [Function Editor](Function-Editor)
 * [Render Editor](Render-Editor)
 * [Modeling](Modeling)
