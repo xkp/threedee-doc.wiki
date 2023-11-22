@@ -4,6 +4,7 @@
     * [Batch Render](Batch-Render)
     * [Function Management](Function-Management)
     * [Material Management](Material-Management)
+    * [Workspace Management](Workspace-Management)
 * [Editor](Editor)
     * [Asset Panel](Asset-Panel)
     * [Function Editor](Function-Editor)
