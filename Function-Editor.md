@@ -1,29 +1,32 @@
 ## Reference
 
-![reference](https://i.imgur.com/0shLRZ0.png)   
+![reference](https://i.imgur.com/iipAJ30.png)   
 
 1. A node representing an instruction.
 2. Inputs.
 3. Outputs.
 4. Node creation menu
 5. Function menu.
-6. Function list.
+6. Instruction list.
 7. A function instance.
 
 ## Introduction
 
-While the [Asset Panel](asset-panel) manages assets, code is managed using the function editor. The code is organized as a connected graph of instructions, each represented as a visual node ([1](#reference)). Each node contains inputs ([2](#reference)) and outputs ([3](#reference)) through which geometry moves until all reachable instructions are executed and the result is the function's resulting geometry.
+While the [Sidebar](sidebar) manages assets, code is managed using the function editor. The code is organized as a connected graph of instructions, each represented as a visual node ([1](#reference)). Each node contains inputs ([2](#reference)) and outputs ([3](#reference)) through which geometry moves until all reachable instructions are executed and the final result is the function's geometry.
+
+When active, the function editor uses the sidebar's tool tab to display all functions and tools. See [Function Tools](#function-tools).
 
 The following topics will be discussed in following sections:
 
 * [Managing Instructions](#managing-instructions)
 * [Creating Instructions](#creating-instructions)
+* [Function Tools](#function-tools)
 * [Creating Functions](#creating-functions)
 * [Copy Paste](#copy-paste)
 
 ## Managing Instructions
 
-The function editor tried to follow standard procedure regarding its mechanics, the concept of a node with inputs and outputs is fairly common. The following sub sections illustrate these mechanisms. It is worth noting that to be executed, nodes must be somehow connected to the input node, normally as a path of other nodes. Nodes that are not connected and hence will not be executed will be displayed transparent for ease of inspection. 
+The function editor manages a connected graph made out of individual instructions and tries to be familiar to those with experience on node-based software. The following sub sections illustrate these mechanisms. It is worth noting that to be executed, nodes must be somehow connected to the input node, normally as a path of other nodes. Nodes that are not connected and hence will not be executed will be displayed transparent for ease of inspection. 
 
 ### working with nodes
 
@@ -42,8 +45,16 @@ The function editor tried to follow standard procedure regarding its mechanics, 
 * **To connect several outputs to an input:** Multiple outputs can be connected to a single input, or copies of the input can be created via the node's context menu.
 
 ## Creating Instructions
+There are three ways to add instructions:
+* **dragging connectors**: Drag an output connector into any space empty space in the canvas where you want the new instruction to appear. The menu depicted as ([4](#reference)) will appear, select the instruction you want created from the list. Alternatively, a sub-menu ([5](#reference)) will provide access to all registered functions.
+* **dragging from the instruction bar**: All basic instructions have an icon on the instruction bar ([6](#reference)). Drag and drop anywhere on the canvas or on an connector to create a linked instruction.
+* **dragging from the side bar**: All functions are listed in the sidebar. Drag and drop anywhere on the canvas or on an connector to create a linked instruction.
 
-To create an instruction drag an output connector into any space empty space in the canvas where you want the new instruction to appear. The menu depicted as ([4](#reference)) will appear, select the instruction you want created from the list. Alternatively, a sub-menu ([5](#reference)) will provide access to all registered functions ([6](#reference)).
+## Function Tools
+
+![reference](https://i.imgur.com/jqjauDU.png)   
+
+The "Tools" section of the editor contains function that are deemed useful for all modelers. These are regular threedee functions that are assigned the tag "TOOL" when exported. Every other function in the project is listed down in the editor. Tools and regular functions can be dragged into the canvas to be added.
 
 ## Creating Functions
 
@@ -53,16 +64,11 @@ To create a function select the nodes intended to be part of it. Remember that c
 
 ### managing assets for a new function
 
-The nodes you intend to convert to functions will, more likely than not, reference assets in the asset tree. These will be transferred into the new function and the dialog pictured below will appear. In the Metadata tab ([1](#reference), not shown) you may name the function. The rest of the tabs ([2](#reference) will display particular assets that are being transferred by their names ([3](#reference).
-
-For each of these assets three transferring options are provided ([4](#reference):
+The nodes you intend to convert to functions will, more likely than not, reference assets in the asset tree. These will be transferred into the new function and the dialog pictured below will appear. For each of these assets three transferring options are provided:
 
 * **Copy:** the asset will be created on the new function but will remain in its "parent" function.
-* **Mode:** the asset will be created on the new function but and deleted in its parent function.
+* **Move:** the asset will be created on the new function but and deleted in its parent function.
 * **Ignore:** the asset will remain in its parent function.
-
-***
-![new function dialog](https://i.imgur.com/LwFh6DC.png)   
 
 ## Copy Paste
 
