@@ -16,15 +16,20 @@
 
 The sidebar manages assets and the tools to edit them. It also contains the render button that creates 3d models from your current function. On top of the sidebar you can find the project panel ([9](#reference)) showing the current project's name and providing access to the project variables and options.
 
+The asset tabs Labels ([9](#reference)), Profiles ([4](#reference)), Materials ([5](#reference)), Variations ([6](#reference)) and Variables ([7](#reference)) present a similar interface like this one: 
+
+![assets](https://i.imgur.com/MYtzfU1.png)   
+
+With a search bar, buttons to add and configure and a list of assets each with its own set of operations. You can double-click the sidebar icons to add an assets where applies.
+
 The following tabs are available:
 
 * [Tools](#tools)
-* [Asset Tabs](#assets)
-* [Variations](#variations)
 * [Labels](#labels)
 * [Profiles](#profiles)
-* [Functions](#functions)
 * [Materials](#materials)
+* [Variations](#variations)
+* [Playback](#playback)
 
 ## Tools
 
@@ -32,7 +37,7 @@ The Tools Tab contains the appropriate editor for the current editor and its sel
 
 ## Labels
 
-Labels are a fundamental part in threedee. For anything to work the system must know what is what, for instance, when ready to populate a façade, the system must know which faces are intended to be a façade. Therefore, faces and edges must be tagged with a correct label. 
+Labels are a fundamental part in Threedee. For anything to work the system must know what is what, for instance, when ready to populate a façade, the system must know which faces are intended to be a façade. Therefore, faces and edges must be tagged with a correct label. 
 
 Label assignment can happen in many ways depending on the instruction that produces the geometry. For instance, when extruding profiles, each profile segment can be assigned a label so every face produced by that segment carries such label. On drawing editors the "assign" action is used to tag the current selection with the corresponding label.
 
@@ -72,18 +77,6 @@ Overhangs, defined as profiles which segments move both up and down are not yet 
 * **hide**: it hill hide the asset.
 * **assign**: it will assign the profile to the selection on the current editor.
 
-## Functions
-
-Functions are the basic unit of execution in threedee and are detail in [Modeling](Modeling). The relevant part is that any function can contain several others as assets. You may think of these assets as user defined tools where its users only provide the input geometry and just need to invoke. Think, for instance, about a "pool" function that creates a swimming pool, any user of that function will create, somewhere in its model, a rectangular space and then use the asset function as another instruction.
-
-The function in the asset list can be internal or imported. Internal functions are created with the Convert to Function feature on the [function editor](Function-Editor). Imported functions can be obtained from other users or projects, these will not be editable. 
-
-### actions
-
-* **edit**: it will change whole editor to edit the selected function, will not be visible for imported functions.
-* **hide**: it hill hide the asset.
-* **delete**: it will remove the function from your project. This operation can not be undone.
-
 ## Materials
 
 Materials provide color information on geometric primitives. A reference can be found in [Materials](Materials). Material packs can be imported from other projects as asset packs. As discussed in the reference, material assets include styles, which are named collections of materials intended to control the material set randomly applied to a rendering without modifying the function that created said rendering.
@@ -94,6 +87,10 @@ Materials provide color information on geometric primitives. A reference can be 
 * **hide**: it hill hide the asset.
 * **delete**: it will remove the function from your project. This operation applied only to styles and can not be undone.
 
+### Playback
+
+As projects get complex we provide tools for the user to review the last run. When activated, playback will display the connectors that were executed during last run in a different color while showing the list of values that the variables took.
+
 ## Configuration Dialog
 
 The configuration dialog is used to manage all the assets (as opposed to only the visible ones in the asset tree). As depicted below as (1), all of the assets are accessible through the dialog. Make sure to click (2) for assets not fitting the tab control.
@@ -102,13 +99,13 @@ All tabs present a list of assets each with a list of actions (3). Such actions 
 
 ***
 
-![reference](https://i.imgur.com/Sji7ClN.png)   
+![reference](https://i.imgur.com/kTMiU7y.png)   
 
 ## Options Dialog
 
 Basic rendering configuration:
 
-![options dialog](https://i.imgur.com/WxyxqHR.png)   
+![options dialog](https://i.imgur.com/MP9SE2m.png)   
 
 1. Whether or not use multiple threads to perform calculations. Speeds up rendering considerably.
 2. Selects the level of detail to render in.
