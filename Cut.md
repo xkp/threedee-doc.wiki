@@ -6,7 +6,7 @@ A cut instruction will make consecutive partitions to a planar face. Each cut wi
 
 Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. See the [Tutorial](examples#tutorial) for simple usage.
 
-![reference](https://i.imgur.com/e4Uam1D.png)   
+![reference](https://i.imgur.com/oyTgVMF.png)   
 
 The naming convention is: The bases (1) are named base_#, the cuts (2) Cut_#_Cut, the resulting segments (3) Cut_#_(Source|Target)(L|R) and segments that are opposite to an already created one (4) will append "Opp" to the original segment name. Every cut creates 4 resulting segments and whether these segments are left, right, source or target depends on the direction the cut was made.
 
@@ -39,7 +39,7 @@ When using this mode, the system will try to fit a fixed number of cuts regardle
 
 When using this mode, the system will try to fit a variable number of cuts of variable lengths. The modeler will be in control of how the space is divided. The following dialog provides those options and n example can be found [here](examples#repeat-by-length). 
 
-![repeat](https://i.imgur.com/ANNpgCt.png)   
+![repeat](https://i.imgur.com/GxabWpS.png)   
 
 1. the repeat mode: by amount or by length
 2. the primary distance and its range
