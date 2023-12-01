@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/nsFsKPs.png)   
+![reference](https://i.imgur.com/Sy1GMmB.png)   
 
 1. method selector
 2. method options
