@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/05d8mEA.png)   
+![reference](https://i.imgur.com/Y7P5Vtn.png)   
 
 1. new case selector
 2. case list
@@ -15,7 +15,7 @@ New cases are added using [(1)](#reference) and can be deleted from the list [(2
 
 A binding is a local variable created per input, the value of that variable reflects an aspect of the input face that is chosen by the user. Bindings have a dedicated tab on the case instruction that looks like this:
 
-![bindings](https://i.imgur.com/uTafVof.png) 
+![bindings](https://i.imgur.com/bIwxfuy.png) 
 
 The available bindings are:   
 
