@@ -4,4 +4,4 @@ An if instruction will redirect the flow of geometry to with its "then" or "else
 
 The if instruction is useful to provide users of functions control over features instead of random selection. An example can be found [here](examples#basic-if).
 
-For more information, see our official lessons: https://www.youtube.com/watch?v=NkKwJInIP1o&ab_channel=ThreedeeInc
+For more information, see our official lessons: https://www.youtube.com/watch?v=VPoD-JurLT4&ab_channel=ThreedeeInc
