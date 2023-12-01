@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/ieQ5Gtm.png)   
+![reference](https://i.imgur.com/actc7po.png)   
 
 1. mode selector
 2. add control. In label mode, add available labels otherwise adds conditions
