@@ -10,6 +10,8 @@
 
 The select instruction will filter and re-route an input geometry into several outputs allowing custom processing for different spaces. The select instruction works has several modes of filtering.
 
+For more information, see our official lessons: https://www.youtube.com/watch?v=6uQm4iWRv44&t=45s&ab_channel=ThreedeeInc 
+
 #### Select by Label
 
 This is the most common mode and therefore the default one. The select instruction will take an arbitrary geometry and will filter it by label producing as many outputs as labels the user specify. Each result face set can be processed separately. An example can be found [here](examples#tutorial).
