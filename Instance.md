@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/iVc5OzA.png)   
+![reference](https://i.imgur.com/bkpmiIb.png)   
 
 1. upload button
 2. pivot selector
@@ -21,7 +21,7 @@ Lastly, the user may choose to keep or remove the target face by using [(3)](#re
 
 Once the instance is positioned on top of the target face, additional transformations are possible. The position, rotation and scale are configurable using the Transform tab pictured below. 
 
-![transform](https://i.imgur.com/wXbPAVu.png)   
+![transform](https://i.imgur.com/HTbrKeQ.png)   
 
 ## Instance Materials
 
