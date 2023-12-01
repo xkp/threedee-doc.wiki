@@ -11,6 +11,8 @@ The case instruction classifies its input faces according to user-defined criter
 
 New cases are added using [(1)](#reference) and can be deleted from the list [(2)](#reference). An example can be found [here](Examples#Basic-Case).
 
+For more information, see our official lessons: https://www.youtube.com/watch?v=4xtfvOVqVaY&ab_channel=ThreedeeInc
+
 #### Bindings
 
 A binding is a local variable created per input, the value of that variable reflects an aspect of the input face that is chosen by the user. Bindings have a dedicated tab on the case instruction that looks like this:
