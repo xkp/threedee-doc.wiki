@@ -1,11 +1,11 @@
 ## Reference
 
-![reference](https://i.imgur.com/4xp5DG0.png)   
+![reference](https://i.imgur.com/eocJV7A.png)   
 
-1. model selector
-2. merge faces selector
-3. closed volume selector
-4. label assignment
+1. method selector
+3. merge faces selector
+4. closed volume selector
+5. label assignment
 
 ## Introduction
 
@@ -15,11 +15,15 @@ It is important to notice that currently profiles must be y-monotonic, i.e. each
 
 Extrude has three modes ([1](#reference)) that determine how to select the profiles for each segment:
 
+#### Extrude by Manual Selection
+
+Each segment will be extruded by the profile mapped to its label. This is the most common operation and therefore the default.
+
 #### Extrude by Label
 
 Each segment will be extruded by the profile specified by its label. Note that for each profile a label is created of the same name. A minimal example [here](examples#extrude-by-label). This is the most common operation and therefore the default.
 
-#### Extrude by Profile
+#### Extrude by Fixed Profile
 
 All segments will be extruded by the specified profile. A minimal example [here](examples#extrude-by-profile).
 
