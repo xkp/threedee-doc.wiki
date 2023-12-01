@@ -13,6 +13,8 @@ The extrude instruction generates 3d volumes out of planar surfaces. It does so 
 
 It is important to notice that currently profiles must be y-monotonic, i.e. each segment distance to the origin must be larger or equal than the previous segment. This applies to negative profiles as well, which are perfectly legal as long as they don't contain overhangs.
 
+For more information, see our official lessons: https://www.youtube.com/watch?v=c4bVUl6aVyk&ab_channel=ThreedeeInc
+
 Extrude has three modes ([1](#reference)) that determine how to select the profiles for each segment:
 
 #### Extrude by Manual Selection
