@@ -2,7 +2,7 @@
 
 Functions are the central unit of processing in threedee. As in any procedural 3d modeler, the idea is to describe *how* a model is built instead of actually building the model out of vertices, edges and faces. A threedee function is a combination of assets and code whose job is to transform an input (often a plain drawing) into the desired 3d model.
 
-For instance, the process of building a simple house can be described as: start with a plot, make some cuts to it to define the living spaces (yard, main house, chimney, backyard), then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all. See the [tutorial](#tutorial) for an example of such a house.
+For instance, the process of building a simple facade can be described as: start with a plot then raise the walls and finally build the roof. The interesting part is that once you teach the software how to build a house it then can build it for *any* plot at all. See the [tutorial](#tutorial) for an example of such a house.
 
 Each step (or instruction) builds on the results of the previous one. In threedee, we represent instructions as visual nodes (see [Function Editor](Function-Editor)) each with inputs and outputs. Those are connected to each other forming the instruction graph whose execution builds procedural 3d models. At the root of such graph is an special instruction "input" which receives the initial geometry (the plot in the house example) and from there on, any instructions whose input is fulfilled gets executed.
 
@@ -19,13 +19,13 @@ Finally, the objective of a procedural modeler is to be able to generate differe
 In the rest of this page we will present a [step by step tutorial](#tutorial), but for more in-depth information you can check this links:
 
 * [Function Editor](Function-Editor)
-* [Asset Panel](Asset-Panel)
+* [Sidebar](Sidebar)
 * [Instructions](Instructions)
 * [Examples](Examples)
 
 ## Tutorial   
 
-For this tutorial we will build the house with chimney used to illustrate threedee on the introduction page. This example presents the user with the simple loop used anywhere in modeling: Cut/Select/Extrude. The combination of these three instructions will provide most of the static modeling in threedee. Download the tutorial from [here](files/Chimney.3de "Tutorial 1"): https://github.com/xkp/threedee-doc/wiki/files/Chimney.3de.
+For this tutorial we will build a simple facade to illustrate threedee instructions. This example presents the user with the simple loop used anywhere in modeling: Cut/Select/Extrude. The combination of these three instructions will provide most of the static modeling in threedee. Download the tutorial from [here](files/Chimney.3de "Tutorial 1"): https://github.com/xkp/threedee-doc/wiki/files/Chimney.3de.
 
 * [Input](#input)
 * [Blueprint](#blueprint)
@@ -36,70 +36,56 @@ For this tutorial we will build the house with chimney used to illustrate threed
 
 ### Input
 
-1- Every new project in threedee starts with an input instruction. This provide the starting point for your model. 
+1- Every new project in threedee starts with an input instruction. This provide the starting point for your model. Double click the input to edit the initial drawing and click the "compass" toolbar button (1) and then choose an appropriate size for your initial rectangle (2). Remember this is only a sketch, what is important here is that everything ought to be named. For convenience, we start with a compass, which assigns standard labels to the appropriate segments.
 
-![input](https://i.imgur.com/OpAEYe0.png)
+![drawing](https://i.imgur.com/xnqj2el.png)
 
-2- Double click the input to edit the initial drawing and click the "compass" toolbar button (1) and then choose an appropriate size for your initial rectangle (2). Remember this is only a sketch, what is important here is that everything ought to be named. For convenience, we start with a compass, which assigns standard labels to the appropriate segments.
+2- After selecting your size (we're using 10x10 meters in this example), save by pressing CTRL+S or by pressing the save button in the toolbar
 
-![drawing](https://i.imgur.com/bBwyj67.png)
+### Volume
 
-3- Save by pressing CTRL+S or by pressing the save button in the toolbar
+1- Create a profile representing a facade. Note that we label all segments including those we will work on later (lower level and upper floors). Also note that we repeat the upper floor segments from 3 o 5 times.
 
-### Blueprint
+![profile](https://i.imgur.com/lkD9Fib.png)
 
-1- We will separate spaces by applying a Cut operation. Cuts perform successive partitions of planar spaces.
+2- Create an extrude instruction by dragging the output connector and selecting "Extrude". On the properties window that appears automatically assign the newly created profile to the "south label"
 
-![cut](https://i.imgur.com/scFdAMl.png)
+![extrude](https://i.imgur.com/xoBybLr.png)
 
-2- Double click the newly created instruction to edit. And start with a similar compass, you will notice you can not change the drawing anymore. No worries, this is just a sketch. Drag a line from anywhere left of the side segment marked as west (dark green) to the right of the east segment. 
+Congratulations, you have created your first volume! For whatever input your function receives the system will create a volume that contains a facade for each segment labeled south.
 
-![cut](https://i.imgur.com/f7CNaHx.png)
+![results](https://i.imgur.com/EGimq1M.png)
 
-Congratulations, you have created your first cut! For whatever input your function receives the system will perform that cut from west to east. But this will hardly be enough to support arbitrary inputs, as you can see on the right, we have added facts (constraints) into the cut. So no matter the input, the cut 0 will be parallel to the south side and keep a suitable distance, that also may change.
+2- Create a simple roof, on the cap face of the extrude we apply a simple inset and negative amount extrude;
 
-3- Repeat the process until all the spaces you want are present in the drawing. Then tag the areas by creating the appropriate labels: lawn, backyard, house and chimney. The end result would look like this:
+![roof](https://i.imgur.com/oYEDDoE.png)
+
+### Detail
+
+1- Select the different faces we want to extend (labeled A and B in this case), once we have separated the faces we can do additional work on them.
+
+![select](https://i.imgur.com/p9fk62O.png)
+
+2- Apply cut instruction to facade: We cut a central area for the door and label the sides as "windows" to do further work.
+
+![cut](https://i.imgur.com/EmejiPh.png)
+
+3- From the cut, select doors and windows to further add processing, for windows, apply a repeat cut in order to create as many windows as can fit the space. 
+
+![repeat](https://i.imgur.com/QwKANSF.png)
+
+4- Apply a simple negative extrude to door and windows in order to create extra volume.
+
+![negative extrude](https://i.imgur.com/tF5YgM7.png)
+
+### Results
+
+Your building should look like this:
+
+![results2](https://i.imgur.com/mFrYvRh.png)
+
+### Applying Functions and Materials 
+
+Holes in the wall are not very visually appealing, so after we have the complete volume of our building we can add custom functions to our building. These functions are outside of the scope of the tutorial so we will only show the final result.
 
 ![cut](https://i.imgur.com/6iMcuOg.png)
-
-### Elevation
-
-1- Now that we have a 2d blueprint of the house we to turn it 3d. This is accomplished by creating the appropriate profiles and assigning them to specific segments in the cut. You will create 3 profiles: front (1), back (2) and chimney (3) that look like this:
-
-![profiles](https://i.imgur.com/xWaOhrj.png)
-
-2- Still on the cut editor (and the bullets refer to its drawing), assign the profiles to the appropriate segments as follows: assign the front profile to segment (1), back to (3) and chimney to (3) and (4).
-
-## Selection
-
-Once we have a correct blueprint, it is often the case we would like to apply different transformations to different spaces. We might want to build a fence for the backyard and so on. The select instruction is used to filter labeled faces so the user can apply the appropriate transformations:
-
-1- Create a Select instruction and add the labels we are concerned with:
-
-![select](https://i.imgur.com/9QFXZo5.png)
-
-2- make sure your model now looks like this
-
-![select](https://i.imgur.com/cxJlB9W.png)
-
-## Extrusion
-
-Even though we have assigned elevation to our faces, the model is still 2d. We must perform extrusions for both the house and the chimney. These instructions will not need further configuration since the elevation is already baked into its input.
-
-1- Connect extrusion instructions to both the chimney and house so your model now looks like:
-
-![extrude](https://i.imgur.com/KjlazBt.png)
-
-2- Render!
-
-![extrude](https://i.imgur.com/Jj66d8o.png)
-
-## Repeating the process
-
-So far we've seen the fir iteration of the cut-select-extrude cycle. And so far we've produced a coarse mesh of the house we intend to build. To continue adding detail you need to continue executing CSE cycles on the resulting faces until you achieve the required level of detail.
-
-Naturally it is not always necessary to execute the full cycle, in our closing example we will add a hole in the chimney. In this case a select is not needed since we can directly obtain the the top face of the chimney extrude (its *cap* face) and we will forgo the cut since we only need to inset the face. No profiles are needed, either, since we will apply an straight extrude with a negative amount:
-
-![detail](https://i.imgur.com/YvTU3Oy.png)
-![detail](https://i.imgur.com/aDMxj6m.png)
-
