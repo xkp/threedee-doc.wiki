@@ -2,6 +2,10 @@
 
 A cut instruction will make consecutive partitions to a planar face. Each cut will be applied in order and by matching its source and target. So it is important the input faces and the cut itself is properly labeled. In addition to source and target segment constraints, each cut and the segments it produces can be further constrained in order to maintain the correctness of the results.
 
+For more information check our official lessons: 
+* Part 1: https://www.youtube.com/watch?v=z-Y3JKkaeJg&ab_channel=ThreedeeInc
+* Part 2: https://www.youtube.com/watch?v=3Fap-odvwM0&ab_channel=ThreedeeInc
+
 ### Usage
 
 Each cut starts with a drawing that sketches the input that is expected. Each segment in this drawing is called a "base" and a name is automatically assigned to it. This name, together with the name of the cuts and its resulting segments will be used to reference the segment when assigning *facts* (constraints) to it or any other segments. See the [Tutorial](examples#tutorial) for simple usage.
