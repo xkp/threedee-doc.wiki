@@ -1,6 +1,6 @@
 ## Reference
 
-![reference](https://i.imgur.com/Lo0bk2s.png)   
+![reference](https://i.imgur.com/3w1ALlw.png)   
 
 1. rename method
 2. rename all faces 
