@@ -13,6 +13,8 @@ The inset instruction will take a planar surface and create a new geometry at wh
 
 Insets are especially useful when dealing with complex geometry. An example can be found [here](examples#basic-inset).
 
+For more information, see our official lessons: https://www.youtube.com/watch?v=N48LeW2us44&ab_channel=ThreedeeInc
+
 ## Merging adjacent faces 
 
 When an inset receives multiple adjacent inputs, the merge option (3) allows the user to forgo internal edges and only apply the inset operation to the perimeter of the input.
