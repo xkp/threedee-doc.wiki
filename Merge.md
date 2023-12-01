@@ -9,7 +9,7 @@
 
 The merge instruction is multi-faceted: it can be used to repair, join or reattach geometry depends on the chosen method. It is important to know that in thredee, as geometry goes through multiple operations it detaches from its neighbors. In other words, connectivity is lost which might be important at some point in the future. Also, undesirable topologies may appear from time to time such as vertices too close to each other or duplicated. Use a merge instruction in these cases.
 
-https://www.youtube.com/watch?v=cFIlAPcLiHU&ab_channel=ThreedeeInc
+For more information, see our official lessons: https://www.youtube.com/watch?v=cFIlAPcLiHU&ab_channel=ThreedeeInc
 
 Merge has three modes ([1](#reference)) that determine the operations performed on the input geometry:
 
