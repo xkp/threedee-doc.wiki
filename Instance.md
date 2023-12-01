@@ -17,6 +17,8 @@ Once the asset has been uploaded, the Instance instruction will position the ass
 
 Lastly, the user may choose to keep or remove the target face by using [(3)](#reference). A minimal example can be found [here](examples#basic-instance).
 
+For more information, see our official lessons: https://www.youtube.com/watch?v=EYkVfB15oqI&ab_channel=ThreedeeInc
+
 ## Transformation
 
 Once the instance is positioned on top of the target face, additional transformations are possible. The position, rotation and scale are configurable using the Transform tab pictured below. 
