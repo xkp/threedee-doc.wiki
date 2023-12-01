@@ -11,3 +11,5 @@ The loop instruction introduces to threedee the concept of recursion. Although i
 The loop function will have 2 outputs: the regular output and a second one called "loop". All geometry going through the regular output will be accumulated and returned by the loop instruction output whereas the results going through the "loop" output will be used as input for the next iteration. 
 
 The instruction will complete when the loop function returns no results or when the maximum number of iterations ([1](#reference)) is reached.
+
+For more information, see our official lessons: https://www.youtube.com/watch?v=JvVINq_lou4&ab_channel=ThreedeeInc
